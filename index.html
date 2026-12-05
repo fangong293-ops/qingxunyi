@@ -555,7 +555,7 @@
           <div class="sec-head">
             <div class="sec-rule"></div>
             <h2 data-i18n="contactTitle">询盘 / 联系我们</h2>
-            <p data-i18n="contactSub">填写表单并提交，系统会打开您的邮件客户端，将询盘发送至 fangong293@gmail.com；图纸请在邮件中添加附件。也可以直接拨打电话或加微信联系。</p>
+            <p data-i18n="contactSub">填写表单直接提交，图纸会随表单一起上传，无需打开邮件。也可以直接拨打电话或加微信联系。</p>
           </div>
           <div class="contact-grid">
             <form class="inquiry" id="inquiryForm" novalidate>
@@ -584,12 +584,12 @@
                 <textarea id="fMsg" name="message" data-ph="请填写：材料、尺寸/图纸、数量、应用场景等"></textarea>
               </div>
               <div class="field">
-                <label for="fFile" data-i18n="lbFile">上传图纸（提示）</label>
-                <input id="fFile" name="drawing" type="file" accept=".pdf,.dwg,.dxf,.ai,.cdr,.jpg,.jpeg,.png,.zip" />
-                <div class="hint" data-i18n="fileHint">图纸文件无法通过网页直接发送：提交后请在打开的邮件中把图纸添加为附件一并发出。支持 PDF / DWG / DXF / 图片等格式。</div>
+                <label for="fFile" data-i18n="lbFile">上传图纸</label>
+                <input id="fFile" name="drawing" type="file" accept=".pdf,.dwg,.dxf,.ai,.cdr,.jpg,.jpeg,.png,.zip,.rar,.step,.stp,.iges,.igs" />
+                <div class="hint" data-i18n="fileHint">图纸会随表单直接上传，最大 30MB。支持 PDF / DWG / DXF / AI / CDR / 图片 / 压缩包等格式。</div>
               </div>
-              <div class="form-note" data-i18n="formNote">提交方式：点击下方按钮后将打开您设备上的邮件客户端，收件人为 fangong293@gmail.com，内容已自动填好，您点发送即可。若设备未配置邮件，可直接拨打 181-2282-8313 或复制邮箱联系。</div>
-              <button class="btn btn-accent" type="submit" style="width:100%" data-i18n="submitBtn">通过邮件发送询盘</button>
+              <div class="form-note" data-i18n="formNote">提交后询盘直接发给我们，一般 24 小时内回复。如提交失败，页面会为您打开邮件发送；也可直接拨打 181-2282-8313 或发邮件至 fangong293@gmail.com。</div>
+              <button class="btn btn-accent" type="submit" style="width:100%" data-i18n="submitBtn">提交询盘</button>
               <div class="form-msg" id="formMsg" role="status"></div>
             </form>
 
@@ -640,7 +640,7 @@
           <p>本网站由<b>东莞市庆寻亿新材料有限公司</b>（Dongguan Qingxunyi New Material Co., Ltd.）运营，公司地址：广东省东莞市常平镇常田路430号4栋202。如有隐私相关问题，请通过邮箱 <a href="mailto:fangong293@gmail.com">fangong293@gmail.com</a> 或电话/微信 +86 181-2282-8313 联系我们。</p>
 
           <h2>2. 我们收集哪些信息</h2>
-          <p>本网站不提供用户注册，不设账号系统，也不会向您索取任何账号或密码。本站的询盘表单通过 mailto 方式工作：点击提交后，表单会打开您设备上的邮件客户端，由您本人将询盘发送至 fangong293@gmail.com；本网站没有服务器接收或存储您在表单中填写的内容。我们实际收到的，仅是您在邮件中主动提供的信息，例如姓名、公司名称、联系方式（邮箱或电话）、感兴趣的产品、需求描述，以及您作为邮件附件发送的产品图纸。</p>
+          <p>本网站不提供用户注册，不设账号系统，也不会向您索取任何账号或密码。提交询盘表单后，内容会发送到我们自己的表单服务（Google Apps Script，运行在我们的 Google 账号下）：您填写的姓名、公司名称、联系方式（邮箱或电话）、感兴趣的产品和需求描述会被记录在一张询盘表格中并以邮件通知我们；您上传的图纸会保存在我们的 Google 云端硬盘中，仅用于报价沟通。我们不会把这些信息分享给第三方，也不会用于询盘以外的用途。</p>
 
           <h2>3. 我们如何使用这些信息</h2>
           <p>我们仅将您提供的信息用于回复您的询盘、根据图纸评估报价、安排打样与生产，以及订单过程中的必要沟通。您发送的图纸仅用于评估报价与为您生产，不会用于其他客户的订单。</p>
@@ -666,7 +666,7 @@
           <p lang="en">This website is operated by <b>Dongguan Qingxunyi New Material Co., Ltd.</b> （东莞市庆寻亿新材料有限公司）, located at Room 202, Building 4, No. 430 Changtian Road, Changping Town, Dongguan, Guangdong, China. For any privacy question, contact us at <a href="mailto:fangong293@gmail.com">fangong293@gmail.com</a> or by phone / WeChat at +86 181-2282-8313.</p>
 
           <h2 lang="en">2. Information We Collect</h2>
-          <p lang="en">This website offers no user registration and no account system, and we never ask for your account credentials or passwords. The inquiry form on this website works through a mailto link: when you submit it, your own email app opens and you send the inquiry to fangong293@gmail.com yourself. This website has no server that receives or stores what you type into the form. The only information we receive is what you choose to include in that email — for example your name, company name, contact details (email or phone), the products you are interested in, your requirement description, and any product drawings you attach.</p>
+          <p lang="en">This website offers no user registration and no account system, and we never ask for your account credentials or passwords. When you submit the inquiry form, your message is sent to our own form service (Google Apps Script, running under our Google account): the name, company, contact details (email or phone), product and requirement you enter are logged in an inquiry sheet and emailed to us, and any drawing you upload is stored in our Google Drive for quotation purposes only. We do not share this information with third parties or use it for anything other than handling your inquiry.</p>
 
           <h2 lang="en">3. How We Use Information</h2>
           <p lang="en">We use the information you send only to reply to your inquiry, evaluate and quote against your drawings, arrange sampling and production, and communicate with you about your order. Drawings you send are used only for quotation and for producing your parts; they are never used for other customers' orders.</p>
@@ -834,16 +834,16 @@ aboutTitle:{zh:'关于我们',en:'About Us'},
 faqTitle:{zh:'常见问题',en:'FAQ'},
 faqSub:{zh:'询价前最常被问到的问题，找不到答案的直接打电话或加微信问。',en:'The questions we are asked most often before an order — if yours is not here, call or WeChat us directly.'},
 contactTitle:{zh:'询盘 / 联系我们',en:'Send an Inquiry'},
-contactSub:{zh:'填写表单并提交，系统会打开您的邮件客户端，将询盘发送至 fangong293@gmail.com；图纸请在邮件中添加附件。也可以直接拨打电话或加微信联系。',en:'Fill in the form and submit — your email app will open with the inquiry addressed to fangong293@gmail.com; please attach your drawing in that email. You can also call or WeChat us directly.'},
+contactSub:{zh:'填写表单直接提交，图纸会随表单一起上传，无需打开邮件。也可以直接拨打电话或加微信联系。',en:'Fill in the form and submit directly — your drawing uploads with the form, no email app needed. You can also call or WeChat us directly.'},
 lbName:{zh:'姓名',en:'Your Name'},
 lbCompany:{zh:'公司',en:'Company'},
 lbContact:{zh:'邮箱 / 电话',en:'Email / Phone'},
 lbProduct:{zh:'感兴趣的产品',en:'Product of Interest'},
 lbMsg:{zh:'需求描述',en:'Requirement Details'},
-lbFile:{zh:'上传图纸（提示）',en:'Drawing Upload (Note)'},
-fileHint:{zh:'图纸文件无法通过网页直接发送：提交后请在打开的邮件中把图纸添加为附件一并发出。支持 PDF / DWG / DXF / 图片等格式。',en:'The drawing file cannot be sent through this web page directly: after submitting, please add it as an attachment in the email that opens. PDF / DWG / DXF / image formats are all fine.'},
-formNote:{zh:'提交方式：点击下方按钮后将打开您设备上的邮件客户端，收件人为 fangong293@gmail.com，内容已自动填好，您点发送即可。若设备未配置邮件，可直接拨打 181-2282-8313 或复制邮箱联系。',en:'How it works: clicking the button below opens your email app with the recipient fangong293@gmail.com and the content pre-filled — just press send. If your device has no email set up, call 181-2282-8313 or write to the email address directly.'},
-submitBtn:{zh:'通过邮件发送询盘',en:'Send Inquiry by Email'},
+lbFile:{zh:'上传图纸',en:'Drawing Upload'},
+fileHint:{zh:'图纸会随表单直接上传，最大 30MB。支持 PDF / DWG / DXF / AI / CDR / 图片 / 压缩包等格式。',en:'Your drawing uploads with the form, up to 30MB. PDF / DWG / DXF / AI / CDR / images / archives are all fine.'},
+formNote:{zh:'提交后询盘直接发给我们，一般 24 小时内回复。如提交失败，页面会为您打开邮件发送；也可直接拨打 181-2282-8313 或发邮件至 fangong293@gmail.com。',en:'Your inquiry goes straight to us after submitting, and we usually reply within 24 hours. If submitting fails, the page opens your email app instead; you can also call +86 181-2282-8313 or email fangong293@gmail.com directly.'},
+submitBtn:{zh:'提交询盘',en:'Submit Inquiry'},
 ccTitle:{zh:'直接联系',en:'Contact Directly'},
 ccPhoneK:{zh:'电话/微信',en:'Phone / WeChat'},
 ccPhoneSub:{zh:'电话与微信同号，欢迎来图咨询',en:'Same number for phone & WeChat — send us your drawing'},
@@ -1131,6 +1131,8 @@ setTimeout(function(){ document.getElementById('fName').focus({preventScroll:tru
 document.getElementById('langZh').addEventListener('click', function(){ LANG='zh'; applyLang(); });
 document.getElementById('langEn').addEventListener('click', function(){ LANG='en'; applyLang();});
 
+var FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwuTbWK_8diQoPGtAn3iaAcy3Mx4MVxRQ1fhiCmZv6t41AH_h56YOkp78rsdcrUI5HDVA/exec';
+
 document.getElementById('inquiryForm').addEventListener('submit', function(e){
 e.preventDefault();
 var name = document.getElementById('fName').value.trim();
@@ -1140,28 +1142,97 @@ var productSel = document.getElementById('fProduct');
 var productText = productSel.options[productSel.selectedIndex].text;
 var msg = document.getElementById('fMsg').value.trim();
 var fileInput = document.getElementById('fFile');
-var fileName = (fileInput.files && fileInput.files.length)? fileInput.files[0].name: '';
+var file = (fileInput.files && fileInput.files.length)? fileInput.files[0] : null;
 var box = document.getElementById('formMsg');
+var btn = this.querySelector('button[type="submit"]');
 if (!name ||!contact){
 box.className = 'form-msg err';
 box.textContent = LANG==='zh'? '请填写姓名和邮箱/电话，方便我们回复您。': 'Please fill in your name and email/phone so we can reply to you.';
 return;
 }
+if (file && file.size > 30*1024*1024){
+box.className = 'form-msg err';
+box.textContent = LANG==='zh'? '图纸文件超过 30MB，请压缩后重发，或直接发邮件至 fangong293@gmail.com。': 'The drawing is over 30MB. Please compress it and retry, or email it to fangong293@gmail.com directly.';
+return;
+}
+btn.disabled = true;
+box.className = 'form-msg ok';
+box.textContent = LANG==='zh'? '正在提交询盘……': 'Submitting your inquiry…';
+
+function mailtoFallback(){
 var lines = [];
 lines.push((LANG==='zh'?'姓名：':'Name: ') + name);
 if (company) lines.push((LANG==='zh'?'公司：':'Company: ') + company);
 lines.push((LANG==='zh'?'联系方式：':'Contact: ') + contact);
 lines.push((LANG==='zh'?'感兴趣的产品：':'Product: ') + productText);
 if (msg) lines.push((LANG==='zh'?'需求描述：':'Details: ') + msg);
-if (fileName) lines.push((LANG==='zh'?'图纸文件（请见邮件附件）：':'Drawing file (see email attachment): ') + fileName);
+if (file) lines.push((LANG==='zh'?'图纸文件（请见邮件附件）：':'Drawing file (see email attachment): ') + file.name);
 var subject = (LANG==='zh'? '【网站询盘】': '[Website Inquiry] ') + productText + ' - ' + name;
 var href = 'mailto:fangong293@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
 box.className = 'form-msg ok';
 box.textContent = LANG==='zh'
-? '正在打开您的邮件客户端……请在邮件中添加图纸附件后点发送。若未自动打开，请直接发邮件至 fangong293@gmail.com 或拨打 181-2282-8313。'
-: 'Opening your email app… Please attach your drawing in the email, then press send. If it does not open, email fangong293@gmail.com or call +86 181-2282-8313 directly.';
-if (typeof gtag === 'function') { gtag('event', 'generate_lead', { 'product': productText }); }
+? '直接提交失败，已为您打开邮件客户端：请在邮件中添加图纸附件后点发送。若未自动打开，请直接发邮件至 fangong293@gmail.com 或拨打 181-2282-8313。'
+: 'Direct submit failed, so your email app is opening instead: please attach your drawing in the email, then press send. If it does not open, email fangong293@gmail.com or call +86 181-2282-8313 directly.';
 window.location.href = href;
+}
+
+function postInquiry(fileData){
+var iframe = document.getElementById('inquiryTarget');
+if (!iframe){
+iframe = document.createElement('iframe');
+iframe.id = 'inquiryTarget';
+iframe.name = 'inquiryTarget';
+iframe.style.display = 'none';
+document.body.appendChild(iframe);
+}
+var form = document.createElement('form');
+form.method = 'POST';
+form.action = FORM_ENDPOINT;
+form.target = 'inquiryTarget';
+form.style.display = 'none';
+function addField(k, v){ var i = document.createElement('input'); i.type = 'hidden'; i.name = k; i.value = v; form.appendChild(i); }
+addField('name', name);
+addField('company', company);
+addField('contact', contact);
+addField('product', productText);
+addField('message', msg);
+addField('page', window.location.href);
+addField('website', '');
+if (fileData){ addField('file_data', fileData.data); addField('file_name', file.name); addField('file_type', file.type || 'application/octet-stream'); }
+document.body.appendChild(form);
+var done = false;
+var timer = setTimeout(function(){ if (!done){ done = true; window.removeEventListener('message', onMsg); cleanup(); btn.disabled = false; mailtoFallback(); } }, 30000);
+function cleanup(){ if (form.parentNode) form.parentNode.removeChild(form); }
+function onMsg(ev){
+var d = ev.data;
+if (!d || typeof d !== 'object' || typeof d.ok === 'undefined') return;
+if (done) return;
+done = true;
+clearTimeout(timer);
+window.removeEventListener('message', onMsg);
+cleanup();
+btn.disabled = false;
+if (d.ok){
+box.className = 'form-msg ok';
+box.textContent = LANG==='zh'? '询盘已提交，我们一般在 24 小时内回复您。': 'Inquiry submitted — we usually reply within 24 hours.';
+if (typeof gtag === 'function') { gtag('event', 'generate_lead', { 'product': productText }); }
+document.getElementById('inquiryForm').reset();
+} else {
+mailtoFallback();
+}
+}
+window.addEventListener('message', onMsg);
+form.submit();
+}
+
+if (file){
+var reader = new FileReader();
+reader.onload = function(){ postInquiry({ data: reader.result.split(',')[1] }); };
+reader.onerror = function(){ btn.disabled = false; mailtoFallback(); };
+reader.readAsDataURL(file);
+} else {
+postInquiry(null);
+}
 });
 
 /* ---------- GA4 contact click events ---------- */
