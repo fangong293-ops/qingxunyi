@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fangong293-ops.github.io/qingxunyi/sitemap.xml
