@@ -1177,52 +1177,35 @@ window.location.href = href;
 }
 
 function postInquiry(fileData){
-var iframe = document.getElementById('inquiryTarget');
-if (!iframe){
-iframe = document.createElement('iframe');
-iframe.id = 'inquiryTarget';
-iframe.name = 'inquiryTarget';
-iframe.style.display = 'none';
-document.body.appendChild(iframe);
-}
-var form = document.createElement('form');
-form.method = 'POST';
-form.action = FORM_ENDPOINT;
-form.target = 'inquiryTarget';
-form.style.display = 'none';
-function addField(k, v){ var i = document.createElement('input'); i.type = 'hidden'; i.name = k; i.value = v; form.appendChild(i); }
-addField('name', name);
-addField('company', company);
-addField('contact', contact);
-addField('product', productText);
-addField('message', msg);
-addField('page', window.location.href);
-addField('website', '');
-if (fileData){ addField('file_data', fileData.data); addField('file_name', file.name); addField('file_type', file.type || 'application/octet-stream'); }
-document.body.appendChild(form);
+var params = new URLSearchParams();
+params.append('name', name);
+params.append('company', company);
+params.append('contact', contact);
+params.append('product', productText);
+params.append('message', msg);
+params.append('page', window.location.href);
+params.append('website', '');
+if (fileData){ params.append('file_data', fileData.data); params.append('file_name', file.name); params.append('file_type', file.type || 'application/octet-stream'); }
 var done = false;
-var timer = setTimeout(function(){ if (!done){ done = true; window.removeEventListener('message', onMsg); cleanup(); btn.disabled = false; mailtoFallback(); } }, 30000);
-function cleanup(){ if (form.parentNode) form.parentNode.removeChild(form); }
-function onMsg(ev){
-var d = ev.data;
-if (!d || typeof d !== 'object' || typeof d.ok === 'undefined') return;
+var timer = setTimeout(function(){ if (!done){ done = true; btn.disabled = false; mailtoFallback(); } }, 120000);
+fetch(FORM_ENDPOINT, { method: 'POST', mode: 'no-cors', body: params })
+.then(function(){
 if (done) return;
 done = true;
 clearTimeout(timer);
-window.removeEventListener('message', onMsg);
-cleanup();
 btn.disabled = false;
-if (d.ok){
 box.className = 'form-msg ok';
 box.textContent = LANG==='zh'? '询盘已提交，我们一般在 24 小时内回复您。': 'Inquiry submitted — we usually reply within 24 hours.';
 if (typeof gtag === 'function') { gtag('event', 'generate_lead', { 'product': productText }); }
 document.getElementById('inquiryForm').reset();
-} else {
+})
+.catch(function(){
+if (done) return;
+done = true;
+clearTimeout(timer);
+btn.disabled = false;
 mailtoFallback();
-}
-}
-window.addEventListener('message', onMsg);
-form.submit();
+});
 }
 
 if (file){
