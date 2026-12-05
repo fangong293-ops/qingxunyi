@@ -323,6 +323,14 @@
         body{padding-bottom:76px}
       }
     </style>
+    <!-- Google tag (gtag.js) - GA4: 庆寻亿独立站 G-3GDXPHQQZ3 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3GDXPHQQZ3"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-3GDXPHQQZ3');
+    </script>
   </head>
   <body>
     <header class="site">
@@ -606,6 +614,7 @@
               <div class="cc-btns">
                 <a class="btn btn-accent" href="tel:+8618122828313" data-i18n="ccCall">拨打电话</a>
                 <a class="btn btn-ghost" href="mailto:fangong293@gmail.com" data-i18n="ccMail">发送邮件</a>
+                <a class="btn btn-ghost" href="https://wa.me/8618122828313" target="_blank" rel="noopener">WhatsApp</a>
               </div>
               <div class="qr-box">
                 <h4 data-i18n="qrTitle">扫码加微信，直接发图纸询价</h4>
@@ -625,7 +634,7 @@
         <div class="legal-card">
           <a class="legal-back" href="#top">← 返回首页 · Back to Home</a>
           <h1>隐私政策</h1>
-          <p class="legal-updated">Privacy Policy · 最后更新 / Last updated: 2026-12-03</p>
+          <p class="legal-updated">Privacy Policy · 最后更新 / Last updated: 2026-12-05</p>
 
           <h2>1. 运营方</h2>
           <p>本网站由<b>东莞市庆寻亿新材料有限公司</b>（Dongguan Qingxunyi New Material Co., Ltd.）运营，公司地址：广东省东莞市常平镇常田路430号4栋202。如有隐私相关问题，请通过邮箱 <a href="mailto:fangong293@gmail.com">fangong293@gmail.com</a> 或电话/微信 +86 181-2282-8313 联系我们。</p>
@@ -640,7 +649,7 @@
           <p>我们不出售您的个人信息，也不会将其用于与您的询盘、订单无关的营销。为完成交付所必需时（例如物流运输），承运方会接触到完成运输所必需的收货信息。</p>
 
           <h2>5. Cookie 与第三方服务</h2>
-          <p>本网站自身不设置用于广告投放或用户追踪的 Cookie。本站页面从 Google Fonts（fonts.googleapis.com）加载字体，您的浏览器连接该服务时可能产生的数据处理，受 Google 隐私政策约束。</p>
+          <p>本网站自身不设置用于广告投放或用户追踪的 Cookie。本站使用 Google Analytics（GA4）统计访问数据（例如访问量、停留页面、点击的联系方式），用于了解哪些产品页面更受关注，不会用它识别您的个人身份；相关数据处理受 Google 隐私政策约束。本站页面从 Google Fonts（fonts.googleapis.com）加载字体，您的浏览器连接该服务时可能产生的数据处理，同样受 Google 隐私政策约束。</p>
 
           <h2>6. 信息保存与您的权利</h2>
           <p>与询盘、订单相关的邮件，我们会在业务沟通与售后所需的期间内保存。如需查询、更正或删除您提供给我们的信息，请发邮件至 <a href="mailto:fangong293@gmail.com">fangong293@gmail.com</a>，我们会予以处理。</p>
@@ -651,7 +660,7 @@
           <hr class="legal-hr" />
 
           <h2 class="legal-big" lang="en">Privacy Policy</h2>
-          <p class="legal-updated" lang="en">Last updated: December 3, 2026</p>
+          <p class="legal-updated" lang="en">Last updated: December 5, 2026</p>
 
           <h2 lang="en">1. Who We Are</h2>
           <p lang="en">This website is operated by <b>Dongguan Qingxunyi New Material Co., Ltd.</b> （东莞市庆寻亿新材料有限公司）, located at Room 202, Building 4, No. 430 Changtian Road, Changping Town, Dongguan, Guangdong, China. For any privacy question, contact us at <a href="mailto:fangong293@gmail.com">fangong293@gmail.com</a> or by phone / WeChat at +86 181-2282-8313.</p>
@@ -666,7 +675,7 @@
           <p lang="en">We do not sell your personal information, and we do not use it for marketing unrelated to your inquiry or order. Where delivery requires it (for example, freight transport), the carrier will necessarily receive the delivery details needed to ship your goods.</p>
 
           <h2 lang="en">5. Cookies and Third-Party Services</h2>
-          <p lang="en">This website itself does not set cookies for advertising or tracking. Its pages load fonts from Google Fonts (fonts.googleapis.com); any data processing arising from your browser's connection to that service is governed by Google's privacy policy.</p>
+          <p lang="en">This website itself does not set cookies for advertising or tracking. It uses Google Analytics (GA4) to measure visits (for example page views and clicks on contact links) so we can see which product pages visitors find useful; it is not used to identify you personally, and the related data processing is governed by Google's privacy policy. Its pages load fonts from Google Fonts (fonts.googleapis.com); any data processing arising from your browser's connection to that service is governed by Google's privacy policy.</p>
 
           <h2 lang="en">6. Retention and Your Rights</h2>
           <p lang="en">Emails relating to inquiries and orders are kept for as long as needed for business communication and after-sales support. To access, correct or delete information you have provided to us, email <a href="mailto:fangong293@gmail.com">fangong293@gmail.com</a> and we will handle your request.</p>
@@ -1151,8 +1160,14 @@ box.className = 'form-msg ok';
 box.textContent = LANG==='zh'
 ? '正在打开您的邮件客户端……请在邮件中添加图纸附件后点发送。若未自动打开，请直接发邮件至 fangong293@gmail.com 或拨打 181-2282-8313。'
 : 'Opening your email app… Please attach your drawing in the email, then press send. If it does not open, email fangong293@gmail.com or call +86 181-2282-8313 directly.';
+if (typeof gtag === 'function') { gtag('event', 'generate_lead', { 'product': productText }); }
 window.location.href = href;
 });
+
+/* ---------- GA4 contact click events ---------- */
+document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){ a.addEventListener('click', function(){ if (typeof gtag === 'function') gtag('event', 'contact_whatsapp'); }); });
+document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){ a.addEventListener('click', function(){ if (typeof gtag === 'function') gtag('event', 'contact_email'); }); });
+document.querySelectorAll('a[href^="tel:"]').forEach(function(a){ a.addEventListener('click', function(){ if (typeof gtag === 'function') gtag('event', 'contact_phone'); }); });
 
 var floatCall = document.getElementById('floatCall');
 function onScroll(){ floatCall.classList.toggle('show', window.scrollY > 560); }
