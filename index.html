@@ -519,7 +519,7 @@
                 <li><span class="tick">✓</span><span data-i18n="aboutL1">按图定制：来图即可评估，图纸、尺寸图均可</span></li>
                 <li><span class="tick">✓</span><span data-i18n="aboutL2">精密模切：公差 ±0.1mm</span></li>
                 <li><span class="tick">✓</span><span data-i18n="aboutL3">48小时打样：快速验证，先试单再量产</span></li>
-                <li><span class="tick">✓</span><span data-i18n="aboutL4">快速交付48小时</span></li>
+                <li><span class="tick">✓</span><span data-i18n="aboutL4">48小时打样</span></li>
                 <li><span class="tick">✓</span><span data-i18n="aboutL5">位置：广东省东莞市常平镇常田路430号4栋202</span></li>
               </ul>
             </div>
@@ -579,9 +579,19 @@
                   <select id="fProduct" name="product"></select>
                 </div>
               </div>
+              <div class="frow">
+                <div class="field">
+                  <label for="fQty" data-i18n="lbQty">需求数量</label>
+                  <input id="fQty" name="quantity" type="text" data-ph="例如：5000 个 / 每月 20000 个" />
+                </div>
+                <div class="field">
+                  <label for="fLead" data-i18n="lbLead">交期要求</label>
+                  <input id="fLead" name="lead_time" type="text" data-ph="例如：两周内交货 / 样品确认后 10 天" />
+                </div>
+              </div>
               <div class="field">
                 <label for="fMsg" data-i18n="lbMsg">需求描述</label>
-                <textarea id="fMsg" name="message" data-ph="请填写：材料、尺寸/图纸、数量、应用场景等"></textarea>
+                <textarea id="fMsg" name="message" data-ph="请填写：产品用途、材料要求、尺寸与公差等"></textarea>
               </div>
               <div class="field">
                 <label for="fFile" data-i18n="lbFile">上传图纸</label>
@@ -839,6 +849,8 @@ lbName:{zh:'姓名',en:'Your Name'},
 lbCompany:{zh:'公司',en:'Company'},
 lbContact:{zh:'邮箱 / 电话',en:'Email / Phone'},
 lbProduct:{zh:'感兴趣的产品',en:'Product of Interest'},
+lbQty:{zh:'需求数量',en:'Quantity'},
+lbLead:{zh:'交期要求',en:'Lead-Time Requirement'},
 lbMsg:{zh:'需求描述',en:'Requirement Details'},
 lbFile:{zh:'上传图纸',en:'Drawing Upload'},
 fileHint:{zh:'图纸会随表单直接上传，最大 30MB。支持 PDF / DWG / DXF / AI / CDR / 图片 / 压缩包等格式。',en:'Your drawing uploads with the form, up to 30MB. PDF / DWG / DXF / AI / CDR / images / archives are all fine.'},
@@ -867,15 +879,17 @@ aboutP2:{zh:'我们主营 3M背胶、EVA泡棉、PC绝缘麦拉片、青稞纸�
 aboutL1:{zh:'按图定制：来图即可评估，图纸、尺寸图均可',en:'Made to drawing: send a drawing or dimension sketch for evaluation'},
 aboutL2:{zh:'精密模切：公差 ±0.1mm',en:'Precision die-cutting: ±0.1mm tolerance'},
 aboutL3:{zh:'48小时打样：快速验证，先试单再量产',en:'48-hour sampling: verify fast, trial order first, then mass production'},
-aboutL4:{zh:'快速交付48小时',en:'Fast delivery in 48 hours'},
+aboutL4:{zh:'48小时打样',en:'Samples in 48 hours'},
 aboutL5:{zh:'位置：广东省东莞市常平镇常田路430号4栋202',en:'Location: Room 202, Building 4, No. 430 Changtian Road, Changping Town, Dongguan, Guangdong'}
 };
 
 var PLACEHOLDERS = {
 fName:{zh:'姓名',en:'Your name'},
+fQty:{zh:'例如：5000 个 / 每月 20000 个',en:'e.g. 5000 pcs / 20000 per month'},
+fLead:{zh:'例如：两周内交货 / 样品确认后 10 天',en:'e.g. delivery within 2 weeks / 10 days after sample approval'},
 fCompany:{zh:'公司名称',en:'Company name'},
 fContact:{zh:'方便回复您的邮箱或电话',en:'Email or phone we can reply to'},
-fMsg:{zh:'请填写：材料、尺寸/图纸、数量、应用场景等',en:'Material, size / drawing, quantity, application, etc.'}
+fMsg:{zh:'请填写：产品用途、材料要求、尺寸与公差等',en:'Product use, material requirements, size and tolerance, etc.'}
 };
 
 var ICONS = {
@@ -962,7 +976,7 @@ var WHY = [
 {zh:{t:'48小时打样', d:'确认图纸后 48 小时内出样，先验证尺寸与贴合，再决定下单。'}, en:{t:'Samples in 48 Hours', d:'Samples within 48 hours of drawing confirmation — verify size and fit before you commit to an order.'}},
 {zh:{t:'公差 ±0.1mm', d:'精密模切，尺寸稳定，装配贴合不返工。'}, en:{t:'±0.1mm Tolerance', d:'Precision die-cutting with stable dimensions — parts fit first time, no rework.'}},
 {zh:{t:'24小时回复报价', d:'收到图纸后 24 小时内给出评估报价，不让您干等。'}, en:{t:'Quotation within 24 Hours', d:'An evaluated quotation within 24 hours of receiving your drawing — no waiting in the dark.'}},
-{zh:{t:'48小时交付', d:'常规订单快速交付，急单可沟通加急安排。'}, en:{t:'48-Hour Delivery', d:'Fast delivery on regular orders; urgent orders can be discussed for expediting.'}},
+{zh:{t:'量产交期报价时确认', d:'量产交期按数量与工艺在报价时确认，急单可沟通加急安排。'}, en:{t:'Lead Time Confirmed in Quotation', d:'Mass-production lead time is confirmed in the quotation based on quantity and process; urgent orders can be discussed for expediting.'}},
 {zh:{t:'支持小批量试单', d:'先小批量试单验证品质与交期，确认无误再放大到量产。'}, en:{t:'Small Trial Orders Welcome', d:'Start with a small trial order to verify quality and lead time, then scale to mass production.'}},
 {zh:{t:'DFM 看图建议', d:'报价前帮您看图纸，指出难加工、易超差的位置并给修改建议，少走弯路。'}, en:{t:'DFM Drawing Review', d:'Before quoting, we review your drawing and flag hard-to-make or tolerance-risky features with suggestions.'}},
 {zh:{t:'图纸保密', d:'您的图纸只用于评估与生产，不外传、不用于其他客户的订单。'}, en:{t:'Drawing Confidentiality', d:'Your drawings are used only for evaluation and your production — never shared or reused for other customers.'}},
@@ -1120,8 +1134,8 @@ var p = null;
 for (var i=0;i<PRODUCTS.length;i++){ if (PRODUCTS[i].id===id) p = PRODUCTS[i];}
 if (p){
 msg.value = LANG==='zh'
-? '您好，我想咨询【'+p.zh.name+'】。材料/规格：；数量：；应用场景：'
-: 'Hello, I would like to inquire about ['+p.en.name+']. Material/spec: ; Quantity: ; Application: ';
+? '您好，我想咨询【'+p.zh.name+'】。材料/规格：；应用场景：'
+: 'Hello, I would like to inquire about ['+p.en.name+']. Material/spec: ; Application: ';
 }
 }
 document.getElementById('contact').scrollIntoView({behavior:'smooth'});
@@ -1141,6 +1155,8 @@ var contact = document.getElementById('fContact').value.trim();
 var productSel = document.getElementById('fProduct');
 var productText = productSel.options[productSel.selectedIndex].text;
 var msg = document.getElementById('fMsg').value.trim();
+var qty = document.getElementById('fQty').value.trim();
+var lead = document.getElementById('fLead').value.trim();
 var fileInput = document.getElementById('fFile');
 var file = (fileInput.files && fileInput.files.length)? fileInput.files[0] : null;
 var box = document.getElementById('formMsg');
@@ -1165,6 +1181,8 @@ lines.push((LANG==='zh'?'姓名：':'Name: ') + name);
 if (company) lines.push((LANG==='zh'?'公司：':'Company: ') + company);
 lines.push((LANG==='zh'?'联系方式：':'Contact: ') + contact);
 lines.push((LANG==='zh'?'感兴趣的产品：':'Product: ') + productText);
+if (qty) lines.push((LANG==='zh'?'需求数量：':'Quantity: ') + qty);
+if (lead) lines.push((LANG==='zh'?'交期要求：':'Lead time: ') + lead);
 if (msg) lines.push((LANG==='zh'?'需求描述：':'Details: ') + msg);
 if (file) lines.push((LANG==='zh'?'图纸文件（请见邮件附件）：':'Drawing file (see email attachment): ') + file.name);
 var subject = (LANG==='zh'? '【网站询盘】': '[Website Inquiry] ') + productText + ' - ' + name;
@@ -1182,6 +1200,8 @@ params.append('name', name);
 params.append('company', company);
 params.append('contact', contact);
 params.append('product', productText);
+params.append('quantity', qty);
+params.append('lead_time', lead);
 params.append('message', msg);
 params.append('page', window.location.href);
 params.append('website', '');
