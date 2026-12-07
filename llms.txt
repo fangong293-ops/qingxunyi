@@ -1,17 +1,17 @@
 # Dongguan Qingxunyi New Material Co., Ltd.
 
-> Die-cut electronic accessories manufacturer in Dongguan, China. Custom die-cutting of 3M adhesive tapes, EVA foam, PC Mylar insulation sheets, barley paper, protective films, silicone non-slip pads, and high-temperature tapes. Tolerance ±0.1mm, samples in 48h, quotes within 24h.
+> Die-cut electronic accessories manufacturer in Dongguan, China. Custom die-cutting of 3M adhesive tapes, EVA foam, PC Mylar insulation sheets, barley paper, protective films, silicone non-slip pads, and high-temperature tapes. Tolerance ±0.1mm, samples in 48h, quotes within 24h, MOQ from 1,000 pcs.
 
 ## Products
 
-- 3M adhesive-backed tapes (die-cut)
-- EVA foam gaskets and pads
-- PC insulation Mylar sheets
-- Barley paper (insulation paper)
-- Protective films
-- Silicone non-slip pads
-- High-temperature tapes
-- Custom die-cutting service
+- [3M adhesive-backed tapes (die-cut)](https://fangong293-ops.github.io/qingxunyi/products/3m-adhesive-tape.html): 3M double-sided tape die-cut to your drawing, for bonding and fixing. Note: we are not an authorized 3M distributor; we only provide die-cutting services for 3M tape materials. 3M is a registered trademark of 3M Company.
+- [EVA foam gaskets and pads](https://fangong293-ops.github.io/qingxunyi/products/eva-foam.html): die-cut EVA foam for cushioning, filling, shockproofing, dustproofing and sealing.
+- [PC insulation Mylar sheets](https://fangong293-ops.github.io/qingxunyi/products/pc-mylar-insulation.html): electrical insulation between PCB, battery and metal housing.
+- [Barley paper (insulation paper)](https://fangong293-ops.github.io/qingxunyi/products/barley-paper.html): electrical insulation, isolation and heat-resistant protection.
+- [Protective films](https://fangong293-ops.github.io/qingxunyi/products/protective-film.html): surface protection for screens, panels and housings.
+- [Silicone non-slip pads](https://fangong293-ops.github.io/qingxunyi/products/silicone-pad.html): anti-slip, damping and fixing pads.
+- [High-temperature tapes](https://fangong293-ops.github.io/qingxunyi/products/high-temp-tape.html): high-temperature masking, fixing and insulation protection.
+- [Custom die-cutting service](https://fangong293-ops.github.io/qingxunyi/products/die-cutting-service.html): precision die-cutting to your drawing, ±0.1mm tolerance, fast sampling and mass production.
 
 ## Industries
 
@@ -22,4 +22,5 @@ Consumer electronics, automotive electronics, telecom equipment, home appliances
 - Website: https://fangong293-ops.github.io/qingxunyi/
 - Email: fangong293@gmail.com
 - Phone / WeChat: +86 181-2282-8313
+- WhatsApp: https://wa.me/8618122828313
 - Address: Room 202, Building 4, No. 430 Changtian Road, Changping Town, Dongguan, Guangdong, China
