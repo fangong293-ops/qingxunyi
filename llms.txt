@@ -13,6 +13,13 @@
 - [High-temperature tapes](https://fangong293-ops.github.io/qingxunyi/products/high-temp-tape.html): high-temperature masking, fixing and insulation protection.
 - [Custom die-cutting service](https://fangong293-ops.github.io/qingxunyi/products/die-cutting-service.html): precision die-cutting to your drawing, ±0.1mm tolerance, fast sampling and mass production.
 
+## Guides
+
+- [EVA Foam vs Silicone Pad: Which Gasket for Your Enclosure?](https://fangong293-ops.github.io/qingxunyi/guides/eva-foam-vs-silicone-pad.html): Sealing and buffering on a budget points to EVA foam; repeated compression, grip and long service life point to silicone. Send your drawing and we will confirm which one fits your gap and compression.
+- [PC Mylar vs Barley Paper Insulation: How to Choose?](https://fangong293-ops.github.io/qingxunyi/guides/pc-mylar-vs-barley-paper.html): PC Mylar suits thin, precise insulation sheets in electronics; barley paper is the classic choice for motor and transformer insulation parts. Tell us the application and thickness, and we quote within 24 hours.
+- [Protective Film vs Masking Tape: Surface Protection or Process Masking?](https://fangong293-ops.github.io/qingxunyi/guides/protective-film-vs-masking-tape.html): Protective film guards finished surfaces until delivery; high-temperature masking tape protects areas during soldering and coating. The deciding question is whether the part sees heat in process.
+- [How to Order Custom Die-Cut Parts: Drawing, Sample, Production](https://fangong293-ops.github.io/qingxunyi/guides/how-to-order-die-cut-parts.html): Send a drawing (or a photo with dimensions), get a quote in 24 hours, approve a sample made in 48 hours, then confirm mass-production lead time with the quotation. MOQ from 1,000 pcs per design, small-batch trials assessed by material.
+
 ## Industries
 
 Consumer electronics, automotive electronics, telecom equipment, home appliances, new energy, industrial equipment.
