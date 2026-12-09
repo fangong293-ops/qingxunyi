@@ -20,6 +20,23 @@
 - [Protective Film vs Masking Tape: Surface Protection or Process Masking?](https://fangong293-ops.github.io/qingxunyi/guides/protective-film-vs-masking-tape.html): Protective film guards finished surfaces until delivery; high-temperature masking tape protects areas during soldering and coating. The deciding question is whether the part sees heat in process.
 - [How to Order Custom Die-Cut Parts: Drawing, Sample, Production](https://fangong293-ops.github.io/qingxunyi/guides/how-to-order-die-cut-parts.html): Send a drawing (or a photo with dimensions), get a quote in 24 hours, approve a sample made in 48 hours, then confirm mass-production lead time with the quotation. MOQ from 1,000 pcs per design, small-batch trials assessed by material.
 
+## English landing pages
+
+- [Custom die-cut industrial protective film](https://fangong293-ops.github.io/qingxunyi/en/custom-die-cut-protective-film.html): made to buyer's drawing, ±0.1mm, 48h samples, MOQ 1,000 pcs, price on request.
+- [Protective film for electronics assembly](https://fangong293-ops.github.io/qingxunyi/en/protective-film-for-electronics-assembly.html)
+- [Protective film for LCD display](https://fangong293-ops.github.io/qingxunyi/en/protective-film-for-lcd-display.html)
+- [Protective film for metal surface](https://fangong293-ops.github.io/qingxunyi/en/protective-film-for-metal-surface.html)
+- [Kiss-cut protective film with pull tab](https://fangong293-ops.github.io/qingxunyi/en/kiss-cut-protective-film-pull-tab.html)
+- [Custom EVA foam gasket](https://fangong293-ops.github.io/qingxunyi/en/custom-eva-foam-gasket.html)
+- [EVA foam sealing gasket for enclosures](https://fangong293-ops.github.io/qingxunyi/en/eva-foam-sealing-gasket-enclosure.html)
+- [Anti-static shielding bags](https://fangong293-ops.github.io/qingxunyi/en/anti-static-shielding-bags.html): custom sizes and printing, MOQ 1,000 pcs, price on request.
+
+## Company facts
+
+- Legal name: Dongguan Qingxunyi New Material Co., Ltd. (东莞市庆寻亿新材料有限公司)
+- Main product: custom die-cut protective film; also 3M adhesive tape die-cutting, EVA foam, PC Mylar insulation, barley paper, silicone pads, high-temperature tape, die-cutting service, PE and anti-static bags.
+- Verified terms only: ±0.1mm tolerance, samples in 48h, quotation within 24h, MOQ 1,000 pcs, made to buyer's drawing, mass-production lead time confirmed with quotation.
+
 ## Industries
 
 Consumer electronics, automotive electronics, telecom equipment, home appliances, new energy, industrial equipment.
