@@ -4,33 +4,33 @@
 
 ## Products
 
-- [3M adhesive-backed tapes (die-cut)](https://fangong293-ops.github.io/qingxunyi/products/3m-adhesive-tape.html): 3M double-sided tape die-cut to your drawing, for bonding and fixing. Note: we are not an authorized 3M distributor; we only provide die-cutting services for 3M tape materials. 3M is a registered trademark of 3M Company.
-- [EVA foam gaskets and pads](https://fangong293-ops.github.io/qingxunyi/products/eva-foam.html): die-cut EVA foam for cushioning, filling, shockproofing, dustproofing and sealing.
-- [PC insulation Mylar sheets](https://fangong293-ops.github.io/qingxunyi/products/pc-mylar-insulation.html): electrical insulation between PCB, battery and metal housing.
-- [Barley paper (insulation paper)](https://fangong293-ops.github.io/qingxunyi/products/barley-paper.html): electrical insulation, isolation and heat-resistant protection.
-- [Protective films](https://fangong293-ops.github.io/qingxunyi/products/protective-film.html): surface protection for screens, panels and housings.
-- [Silicone non-slip pads](https://fangong293-ops.github.io/qingxunyi/products/silicone-pad.html): anti-slip, damping and fixing pads.
-- [High-temperature tapes](https://fangong293-ops.github.io/qingxunyi/products/high-temp-tape.html): high-temperature masking, fixing and insulation protection.
-- [Custom die-cutting service](https://fangong293-ops.github.io/qingxunyi/products/die-cutting-service.html): precision die-cutting to your drawing, ±0.1mm tolerance, fast sampling and mass production.
+- [3M adhesive-backed tapes (die-cut)](https://qingxunyi.com/products/3m-adhesive-tape.html): 3M double-sided tape die-cut to your drawing, for bonding and fixing. Note: we are not an authorized 3M distributor; we only provide die-cutting services for 3M tape materials. 3M is a registered trademark of 3M Company.
+- [EVA foam gaskets and pads](https://qingxunyi.com/products/eva-foam.html): die-cut EVA foam for cushioning, filling, shockproofing, dustproofing and sealing.
+- [PC insulation Mylar sheets](https://qingxunyi.com/products/pc-mylar-insulation.html): electrical insulation between PCB, battery and metal housing.
+- [Barley paper (insulation paper)](https://qingxunyi.com/products/barley-paper.html): electrical insulation, isolation and heat-resistant protection.
+- [Protective films](https://qingxunyi.com/products/protective-film.html): surface protection for screens, panels and housings.
+- [Silicone non-slip pads](https://qingxunyi.com/products/silicone-pad.html): anti-slip, damping and fixing pads.
+- [High-temperature tapes](https://qingxunyi.com/products/high-temp-tape.html): high-temperature masking, fixing and insulation protection.
+- [Custom die-cutting service](https://qingxunyi.com/products/die-cutting-service.html): precision die-cutting to your drawing, ±0.1mm tolerance, fast sampling and mass production.
 
 ## Guides
 
-- [EVA Foam vs Silicone Pad: Which Gasket for Your Enclosure?](https://fangong293-ops.github.io/qingxunyi/guides/eva-foam-vs-silicone-pad.html): Sealing and buffering on a budget points to EVA foam; repeated compression, grip and long service life point to silicone. Send your drawing and we will confirm which one fits your gap and compression.
-- [PC Mylar vs Barley Paper Insulation: How to Choose?](https://fangong293-ops.github.io/qingxunyi/guides/pc-mylar-vs-barley-paper.html): PC Mylar suits thin, precise insulation sheets in electronics; barley paper is the classic choice for motor and transformer insulation parts. Tell us the application and thickness, and we quote within 24 hours.
-- [Protective Film vs Masking Tape: Surface Protection or Process Masking?](https://fangong293-ops.github.io/qingxunyi/guides/protective-film-vs-masking-tape.html): Protective film guards finished surfaces until delivery; high-temperature masking tape protects areas during soldering and coating. The deciding question is whether the part sees heat in process.
-- [How to Order Custom Die-Cut Parts: Drawing, Sample, Production](https://fangong293-ops.github.io/qingxunyi/guides/how-to-order-die-cut-parts.html): Send a drawing (or a photo with dimensions), get a quote in 24 hours, approve a sample made in 48 hours, then confirm mass-production lead time with the quotation. MOQ from 1,000 pcs per design, small-batch trials assessed by material.
+- [EVA Foam vs Silicone Pad: Which Gasket for Your Enclosure?](https://qingxunyi.com/guides/eva-foam-vs-silicone-pad.html): Sealing and buffering on a budget points to EVA foam; repeated compression, grip and long service life point to silicone. Send your drawing and we will confirm which one fits your gap and compression.
+- [PC Mylar vs Barley Paper Insulation: How to Choose?](https://qingxunyi.com/guides/pc-mylar-vs-barley-paper.html): PC Mylar suits thin, precise insulation sheets in electronics; barley paper is the classic choice for motor and transformer insulation parts. Tell us the application and thickness, and we quote within 24 hours.
+- [Protective Film vs Masking Tape: Surface Protection or Process Masking?](https://qingxunyi.com/guides/protective-film-vs-masking-tape.html): Protective film guards finished surfaces until delivery; high-temperature masking tape protects areas during soldering and coating. The deciding question is whether the part sees heat in process.
+- [How to Order Custom Die-Cut Parts: Drawing, Sample, Production](https://qingxunyi.com/guides/how-to-order-die-cut-parts.html): Send a drawing (or a photo with dimensions), get a quote in 24 hours, approve a sample made in 48 hours, then confirm mass-production lead time with the quotation. MOQ from 1,000 pcs per design, small-batch trials assessed by material.
 
 ## English landing pages
 
-- [Custom die-cut industrial protective film](https://fangong293-ops.github.io/qingxunyi/en/custom-die-cut-protective-film.html): made to buyer's drawing, ±0.1mm, 48h samples, MOQ 1,000 pcs, price on request.
-- [Protective film for electronics assembly](https://fangong293-ops.github.io/qingxunyi/en/protective-film-for-electronics-assembly.html)
-- [Protective film for LCD display](https://fangong293-ops.github.io/qingxunyi/en/protective-film-for-lcd-display.html)
-- [Protective film for metal surface](https://fangong293-ops.github.io/qingxunyi/en/protective-film-for-metal-surface.html)
-- [Kiss-cut protective film with pull tab](https://fangong293-ops.github.io/qingxunyi/en/kiss-cut-protective-film-pull-tab.html)
-- [Custom EVA foam gasket](https://fangong293-ops.github.io/qingxunyi/en/custom-eva-foam-gasket.html)
-- [EVA foam sealing gasket for enclosures](https://fangong293-ops.github.io/qingxunyi/en/eva-foam-sealing-gasket-enclosure.html)
-- [Custom self-adhesive labels](https://fangong293-ops.github.io/qingxunyi/en/custom-self-adhesive-labels.html): packaging sub-line — electronic/barcode/roll labels, hang tags, manuals; lead time and price by customer sample/specification.
-- [Anti-static shielding bags](https://fangong293-ops.github.io/qingxunyi/en/anti-static-shielding-bags.html): custom sizes and printing, MOQ 1,000 pcs, price on request.
+- [Custom die-cut industrial protective film](https://qingxunyi.com/en/custom-die-cut-protective-film.html): made to buyer's drawing, ±0.1mm, 48h samples, MOQ 1,000 pcs, price on request.
+- [Protective film for electronics assembly](https://qingxunyi.com/en/protective-film-for-electronics-assembly.html)
+- [Protective film for LCD display](https://qingxunyi.com/en/protective-film-for-lcd-display.html)
+- [Protective film for metal surface](https://qingxunyi.com/en/protective-film-for-metal-surface.html)
+- [Kiss-cut protective film with pull tab](https://qingxunyi.com/en/kiss-cut-protective-film-pull-tab.html)
+- [Custom EVA foam gasket](https://qingxunyi.com/en/custom-eva-foam-gasket.html)
+- [EVA foam sealing gasket for enclosures](https://qingxunyi.com/en/eva-foam-sealing-gasket-enclosure.html)
+- [Custom self-adhesive labels](https://qingxunyi.com/en/custom-self-adhesive-labels.html): packaging sub-line — electronic/barcode/roll labels, hang tags, manuals; lead time and price by customer sample/specification.
+- [Anti-static shielding bags](https://qingxunyi.com/en/anti-static-shielding-bags.html): custom sizes and printing, MOQ 1,000 pcs, price on request.
 
 ## Company facts
 
@@ -44,7 +44,7 @@ Consumer electronics, automotive electronics, telecom equipment, home appliances
 
 ## Contact
 
-- Website: https://fangong293-ops.github.io/qingxunyi/
+- Website: https://qingxunyi.com/
 - Email: fangong293@gmail.com
 - Phone / WeChat: +86 181-2282-8313
 - WhatsApp: https://wa.me/8618122828313

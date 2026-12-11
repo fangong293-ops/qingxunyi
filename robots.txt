@@ -13,4 +13,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://fangong293-ops.github.io/qingxunyi/sitemap.xml
+Sitemap: https://qingxunyi.com/sitemap.xml
