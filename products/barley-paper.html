@@ -112,6 +112,16 @@ footer.site a{color:#d7e4ee;text-decoration:none}
 .sticky-cta a{display:flex;align-items:center;justify-content:center;min-height:56px;color:#fff;font-weight:800;text-decoration:none;font-size:15px}
 .sticky-cta a+a{border-left:1px solid rgba(255,255,255,.18)}
 .sticky-cta a.cta-rfq{background:var(--accent);color:var(--accent-ink)}}
+
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.detail-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.detail-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.detail-card .txt{padding:16px 18px}
+.detail-card h3{margin:0 0 8px;font-size:18px}
+.detail-card p{margin:4px 0;color:var(--muted);font-size:14.5px}
+.detail-card .cap{font-size:12px;color:var(--muted);padding:8px 14px;background:var(--chip);border-top:1px solid var(--line)}
+.scene-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+@media(max-width:720px){.detail-grid,.scene-grid{grid-template-columns:1fr}}
 </style>
 <!-- Google tag (gtag.js) - GA4: 庆寻亿独立站 G-3GDXPHQQZ3 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3GDXPHQQZ3"></script>
@@ -151,6 +161,7 @@ gtag('config', 'G-3GDXPHQQZ3');
 <a class="btn btn-outline" href="https://wa.me/8618122828313" target="_blank" rel="noopener">WhatsApp</a>
 <a class="btn btn-outline" href="../index.html#wechat-qr">微信 WeChat</a>
 </div>
+<section><h2>产品实拍与应用场景 / Product &amp; Application Scenes</h2><div class="detail-grid"><article class="detail-card"><img data-pimg="ba-real-roll" loading="lazy" alt="产品照片 · Product photo — barley paper roll 青稞纸卷材"><div class="cap">产品照片 · Product photo — barley paper roll 青稞纸卷材</div></article><article class="detail-card"><img data-pimg="ba-real-pads" loading="lazy" alt="产品照片 · Product photo — die-cut barley paper pads 青稞纸模切垫片"><div class="cap">产品照片 · Product photo — die-cut barley paper pads 青稞纸模切垫片</div></article></div><div class="scene-grid"><article class="detail-card"><img data-pimg="barley-scene-motor" loading="lazy" alt="场景示意图 AI生成 Illustrative scene: 电机变压器内部隔离 Motor & transformer isolation"><div class="txt"><h3>电机变压器内部隔离 Motor & transformer isolation</h3><p>用途：垫在绕组、铁芯等部件之间做层间绝缘隔离。</p><p>贴合部位：电机槽内、变压器绕组层间、线圈与铁芯之间。</p><p>解决问题：防层间短路、防摩擦破损，纸质绝缘易成型贴合。</p><p lang="en">Use: layer insulation inside motors and transformers. Fits: motor slots, between windings, coil-to-core interfaces. Solves: interlayer shorts and abrasion, in an easy-to-form paper.</p></div><div class="cap">场景示意图（AI生成）· Illustrative scene, AI-generated — 实际产品以真实照片与打样为准</div></article><article class="detail-card"><img data-pimg="barley-scene-heat" loading="lazy" alt="场景示意图 AI生成 Illustrative scene: 发热元件耐温隔离 Heat-side isolation"><div class="txt"><h3>发热元件耐温隔离 Heat-side isolation</h3><p>用途：隔在发热元件与相邻部件之间做耐温防护。</p><p>贴合部位：发热体表面、电源模块、加热组件周边。</p><p>解决问题：隔离热量与电气接触，保护周边线材和塑胶件。</p><p lang="en">Use: heat-resistant barrier next to heating elements. Fits: heater surfaces, power modules, heating assemblies. Solves: heat and electrical contact damaging nearby wires and plastics.</p></div><div class="cap">场景示意图（AI生成）· Illustrative scene, AI-generated — 实际产品以真实照片与打样为准</div></article></div><p class="desc">说明：产品图为真实照片（标注为产品图者除外）；应用场景图为AI生成示意，已逐张标注用途、贴合部位与解决的问题，实际效果以打样验证为准。规格只用已确认承诺：±0.1mm / 48h打样 / 24h报价 / MOQ 1000pcs起，未编造厚度、粘性、耐温等参数。<br><span lang="en">Note: product photos are real (except where labelled product image); application scenes are AI-generated illustrations, each labelled with use, fitting position and problem solved — verify with samples. Only confirmed specs are stated: ±0.1mm / 48h samples / 24h quote / MOQ from 1,000 pcs.</span></p></section>
 <section>
 <h2>规格与服务承诺 / Specifications &amp; Service</h2>
 <div class="card"><table class="spec-t">
@@ -213,9 +224,9 @@ gtag('config', 'G-3GDXPHQQZ3');
 <script>
 (function(){
 var loaded=null;
-function loadImages(){if(!loaded){loaded=new Promise(function(resolve,reject){var sc=document.createElement('script');sc.src='../images.js';sc.onload=resolve;sc.onerror=reject;document.head.appendChild(sc);});}return loaded;}
-function fill(img){loadImages().then(function(){var d=window.QXY_IMAGES&&window.QXY_IMAGES[img.getAttribute('data-img')];if(d)img.src=d;}).catch(function(){});}
-var imgs=document.querySelectorAll('img[data-img]');
+function loadImages(){if(!loaded){loaded=new Promise(function(resolve,reject){var sc=document.createElement('script');sc.src='../images.js';var sc2=document.createElement('script');sc2.src='../product-images-barley-paper.js';document.head.appendChild(sc2);sc.onload=resolve;sc.onerror=reject;document.head.appendChild(sc);});}return loaded;}
+function fill(img){loadImages().then(function(){var d=(window.QXY_IMAGES&&window.QXY_IMAGES[img.getAttribute('data-img')])||(window.QXY_PRODUCT_IMAGES&&window.QXY_PRODUCT_IMAGES[img.getAttribute('data-pimg')]);if(d)img.src=d;else setTimeout(function(){fill(img);},600);}).catch(function(){});}
+var imgs=document.querySelectorAll('img[data-img],img[data-pimg]');
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);fill(e.target);}});},{rootMargin:'300px'});imgs.forEach(function(img){io.observe(img);});}else{imgs.forEach(fill);}
 document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){a.addEventListener('click',function(){if(typeof gtag==='function')gtag('event','contact_whatsapp');});});
 })();

@@ -112,6 +112,16 @@ footer.site a{color:#d7e4ee;text-decoration:none}
 .sticky-cta a{display:flex;align-items:center;justify-content:center;min-height:56px;color:#fff;font-weight:800;text-decoration:none;font-size:15px}
 .sticky-cta a+a{border-left:1px solid rgba(255,255,255,.18)}
 .sticky-cta a.cta-rfq{background:var(--accent);color:var(--accent-ink)}}
+
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.detail-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.detail-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.detail-card .txt{padding:16px 18px}
+.detail-card h3{margin:0 0 8px;font-size:18px}
+.detail-card p{margin:4px 0;color:var(--muted);font-size:14.5px}
+.detail-card .cap{font-size:12px;color:var(--muted);padding:8px 14px;background:var(--chip);border-top:1px solid var(--line)}
+.scene-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+@media(max-width:720px){.detail-grid,.scene-grid{grid-template-columns:1fr}}
 </style>
 <!-- Google tag (gtag.js) - GA4: 庆寻亿独立站 G-3GDXPHQQZ3 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3GDXPHQQZ3"></script>
@@ -151,6 +161,7 @@ gtag('config', 'G-3GDXPHQQZ3');
 <a class="btn btn-outline" href="https://wa.me/8618122828313" target="_blank" rel="noopener">WhatsApp</a>
 <a class="btn btn-outline" href="../index.html#wechat-qr">微信 WeChat</a>
 </div>
+<section><h2>产品实拍与应用场景 / Product &amp; Application Scenes</h2><div class="detail-grid"><article class="detail-card"><img data-pimg="dc-real-parts" loading="lazy" alt="产品照片 · Product photo — die-cut parts array 模切零件阵列"><div class="cap">产品照片 · Product photo — die-cut parts array 模切零件阵列</div></article><article class="detail-card"><img data-pimg="dc-real-rotary" loading="lazy" alt="设备照片 · Equipment photo — rotary die-cutting 轮转模切"><div class="cap">设备照片 · Equipment photo — rotary die-cutting 轮转模切</div></article></div><div class="scene-grid"><article class="detail-card"><img data-pimg="diecut-scene-machine" loading="lazy" alt="场景示意图 AI生成 Illustrative scene: 按图模切成型 Die-cut to drawing"><div class="txt"><h3>按图模切成型 Die-cut to drawing</h3><p>用途：卷材/片材上机冲切，一次成型异形轮廓与孔位。</p><p>贴合部位：背胶、泡棉、绝缘片、保护膜等材料的模切加工环节。</p><p>解决问题：异形件手工裁不准的问题，公差±0.1mm批量一致。</p><p lang="en">Use: sheet/roll material die-cut into irregular outlines and holes in one pass. Fits: adhesive, foam, insulation and film converting. Solves: inaccurate hand cutting, holding ±0.1mm across the batch.</p></div><div class="cap">场景示意图（AI生成）· Illustrative scene, AI-generated — 实际产品以真实照片与打样为准</div></article><article class="detail-card"><img data-pimg="diecut-scene-qc" loading="lazy" alt="场景示意图 AI生成 Illustrative scene: 尺寸品检确认 QC inspection"><div class="txt"><h3>尺寸品检确认 QC inspection</h3><p>用途：出货前量测关键尺寸，确认与图纸一致。</p><p>贴合部位：模切件外形、孔位、孔距等关键尺寸点。</p><p>解决问题：尺寸偏差提前拦截，避免整批装配不上退货。</p><p lang="en">Use: key dimensions measured before shipment against the drawing. Fits: outlines, hole positions and pitch. Solves: catching size deviation before it becomes an assembly failure.</p></div><div class="cap">场景示意图（AI生成）· Illustrative scene, AI-generated — 实际产品以真实照片与打样为准</div></article></div><p class="desc">说明：产品图为真实照片（标注为产品图者除外）；应用场景图为AI生成示意，已逐张标注用途、贴合部位与解决的问题，实际效果以打样验证为准。规格只用已确认承诺：±0.1mm / 48h打样 / 24h报价 / MOQ 1000pcs起，未编造厚度、粘性、耐温等参数。<br><span lang="en">Note: product photos are real (except where labelled product image); application scenes are AI-generated illustrations, each labelled with use, fitting position and problem solved — verify with samples. Only confirmed specs are stated: ±0.1mm / 48h samples / 24h quote / MOQ from 1,000 pcs.</span></p></section>
 <section>
 <h2>规格与服务承诺 / Specifications &amp; Service</h2>
 <div class="card"><table class="spec-t">
@@ -213,9 +224,9 @@ gtag('config', 'G-3GDXPHQQZ3');
 <script>
 (function(){
 var loaded=null;
-function loadImages(){if(!loaded){loaded=new Promise(function(resolve,reject){var sc=document.createElement('script');sc.src='../images.js';sc.onload=resolve;sc.onerror=reject;document.head.appendChild(sc);});}return loaded;}
-function fill(img){loadImages().then(function(){var d=window.QXY_IMAGES&&window.QXY_IMAGES[img.getAttribute('data-img')];if(d)img.src=d;}).catch(function(){});}
-var imgs=document.querySelectorAll('img[data-img]');
+function loadImages(){if(!loaded){loaded=new Promise(function(resolve,reject){var sc=document.createElement('script');sc.src='../images.js';var sc2=document.createElement('script');sc2.src='../product-images-die-cutting-service.js';document.head.appendChild(sc2);sc.onload=resolve;sc.onerror=reject;document.head.appendChild(sc);});}return loaded;}
+function fill(img){loadImages().then(function(){var d=(window.QXY_IMAGES&&window.QXY_IMAGES[img.getAttribute('data-img')])||(window.QXY_PRODUCT_IMAGES&&window.QXY_PRODUCT_IMAGES[img.getAttribute('data-pimg')]);if(d)img.src=d;else setTimeout(function(){fill(img);},600);}).catch(function(){});}
+var imgs=document.querySelectorAll('img[data-img],img[data-pimg]');
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);fill(e.target);}});},{rootMargin:'300px'});imgs.forEach(function(img){io.observe(img);});}else{imgs.forEach(fill);}
 document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){a.addEventListener('click',function(){if(typeof gtag==='function')gtag('event','contact_whatsapp');});});
 })();
