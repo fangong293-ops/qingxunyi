@@ -1,6 +1,6 @@
 # Dongguan Qingxunyi New Material Co., Ltd.
 
-> Protective-film-led die-cut electronic accessories manufacturer in Dongguan, China. Custom die-cutting of protective films (lead product), 3M adhesive tapes, EVA foam, PC Mylar insulation sheets, barley paper, silicone non-slip pads, and high-temperature tapes. Self-adhesive labels are a packaging sub-line; label lead time and price are confirmed against the customer sample/specification (die-cut tolerance/sampling terms do not apply to labels). Tolerance ±0.1mm, samples in 48h, quotes within 24h, small-batch trial orders welcome, quantity confirmed by specification.
+> Protective-film-led die-cut electronic accessories supplier and custom die-cutting service provider in Dongguan, China （东莞市庆寻亿新材料有限公司，保护膜领衔的模切电子辅料供应商与按图模切加工服务商）. Custom die-cutting of protective films (lead product), 3M adhesive tapes, EVA foam, PC Mylar insulation sheets, barley paper, silicone non-slip pads, and high-temperature tapes. Self-adhesive labels are a packaging sub-line; label lead time and price are confirmed against the customer sample/specification (die-cut tolerance/sampling terms do not apply to labels). Tolerance ±0.1mm, samples in 48h, quotes within 24h, small-batch trial orders welcome, quantity confirmed by specification.
 
 ## Products
 
@@ -19,6 +19,22 @@
 - [PC Mylar vs Barley Paper Insulation: How to Choose?](https://qingxunyi.com/guides/pc-mylar-vs-barley-paper.html): PC Mylar suits thin, precise insulation sheets in electronics; barley paper is the classic choice for motor and transformer insulation parts. Tell us the application and thickness, and we quote within 24 hours.
 - [Protective Film vs Masking Tape: Surface Protection or Process Masking?](https://qingxunyi.com/guides/protective-film-vs-masking-tape.html): Protective film guards finished surfaces until delivery; high-temperature masking tape protects areas during soldering and coating. The deciding question is whether the part sees heat in process.
 - [How to Order Custom Die-Cut Parts: Drawing, Sample, Production](https://qingxunyi.com/guides/how-to-order-die-cut-parts.html): Send a drawing (or a photo with dimensions), get a quote in 24 hours, approve a sample made in 48 hours, then confirm mass-production lead time with the quotation. Small-batch trial orders welcome, quantity confirmed by specification.
+
+- [Protective Film Supplier in China: How Buyers Choose](https://qingxunyi.com/guides/protective-film-supplier-china.html): what to specify for custom die-cut protective film — substrate, thickness, adhesion, size and quantity.
+- [Die Cut EVA Foam in China: Gaskets and Pads](https://qingxunyi.com/guides/die-cut-eva-foam-manufacturer.html): custom EVA foam gaskets, pads and sealing parts; specify density, thickness, size and quantity.
+
+## 中文页面 (Chinese pages)
+
+- [东莞模切加工｜东莞市庆寻亿新材料有限公司](https://qingxunyi.com/cn/): 保护膜、EVA泡棉、背胶、PC绝缘麦拉片、青稞纸、硅胶防滑垫、高温胶带模切定制，公差±0.1mm，规格确认后48小时打样，规格齐全后24小时报价，小批量可试单、数量按规格确认。
+- [东莞保护膜模切定制](https://qingxunyi.com/cn/protective-film.html): 屏幕、镜片、面板与壳体表面防护，按图模切。
+- [东莞EVA泡棉模切定制](https://qingxunyi.com/cn/eva-foam.html): 设备内部缓冲防震、外壳接缝密封防尘。
+- [东莞背胶模切定制](https://qingxunyi.com/cn/3m-adhesive-tape.html): 结构件粘接、铭牌装饰件粘贴；材料模切加工，非品牌方产品。
+- [东莞PC绝缘麦拉片模切定制](https://qingxunyi.com/cn/pc-mylar-insulation.html): PCB与金属壳体绝缘、电池组隔离。
+- [东莞青稞纸模切定制](https://qingxunyi.com/cn/barley-paper.html): 电机与电源绝缘隔离。
+- [东莞硅胶防滑垫模切定制](https://qingxunyi.com/cn/silicone-pad.html): 防滑、减震、支撑。
+- [东莞高温胶带模切定制](https://qingxunyi.com/cn/high-temp-tape.html): 高温遮蔽与固定，耐温参数按具体材料确认。
+- [东莞模切加工服务](https://qingxunyi.com/cn/die-cutting-service.html): 按图纸或样品模切，小批量试单，数量按规格确认。
+- [东莞保护膜模切厂家页](https://qingxunyi.com/zh/): 东莞常平，主推保护膜模切，±0.1mm，48小时打样，24小时报价。
 
 ## English landing pages
 
@@ -45,7 +61,7 @@ Consumer electronics, automotive electronics, telecom equipment, home appliances
 ## Contact
 
 - Website: https://qingxunyi.com/
-- Email: fangong293@gmail.com
+- Email: sales@qingxunyi.com
 - Phone / WeChat: +86 181-2282-8313
 - WhatsApp: https://wa.me/8618122828313
 - Address: Room 202, Building 4, No. 430 Changtian Road, Changping Town, Dongguan, Guangdong, China
