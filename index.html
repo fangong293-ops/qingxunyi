@@ -704,6 +704,7 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
                 <div class="hint" data-i18n="fileHint">图纸会随表单直接上传，最大 30MB。支持 PDF / DWG / DXF / AI / CDR / 图片 / 压缩包等格式。</div>
               </div>
               <div class="form-note" data-i18n="formNote">提交后询盘直接发给我们，一般 24 小时内回复。如提交失败，页面会为您打开邮件发送；也可直接拨打 181-2282-8313 或发邮件至 fangong293@gmail.com。</div>
+              <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden"><label>Website<input id="fWebsite" name="website" type="text" tabindex="-1" autocomplete="off" /></label></div>
               <button class="btn btn-accent" type="submit" style="width:100%" data-i18n="submitBtn">提交询盘</button>
               <div class="form-msg" id="formMsg" role="status"></div>
             </form>
@@ -1317,6 +1318,8 @@ var FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwuTbWK_8diQoPGtAn3
 
 document.getElementById('inquiryForm').addEventListener('submit', function(e){
 e.preventDefault();
+var _hp = document.getElementById('fWebsite');
+if (_hp && _hp.value) { var _b = document.getElementById('formMsg'); _b.className = 'form-msg ok'; _b.textContent = LANG==='zh'? '询盘已提交，我们一般在 24 小时内回复您。': 'Inquiry submitted — we usually reply within 24 hours.'; return; }
 var name = document.getElementById('fName').value.trim();
 var company = document.getElementById('fCompany').value.trim();
 var contact = document.getElementById('fContact').value.trim();
@@ -1372,7 +1375,7 @@ params.append('quantity', qty);
 params.append('lead_time', lead);
 params.append('message', msg);
 params.append('page', window.location.href);
-params.append('website', '');
+params.append('website', (document.getElementById('fWebsite')||{}).value || '');
 if (fileData){ params.append('file_data', fileData.data); params.append('file_name', file.name); params.append('file_type', file.type || 'application/octet-stream'); }
 var done = false;
 var timer = setTimeout(function(){ if (!done){ done = true; btn.disabled = false; mailtoFallback(); } }, 120000);
