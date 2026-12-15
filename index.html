@@ -132,8 +132,6 @@
 
       /* ---------- hero ---------- */
       .hero{position:relative;color:#fff;background:var(--steel-deep)}
-      .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
-      .hero-shade{position:absolute;inset:0;background:linear-gradient(100deg,rgba(9,26,40,.93) 30%,rgba(9,26,40,.55) 70%,rgba(9,26,40,.35))}
       .hero-inner{position:relative;padding:64px 0 56px;max-width:760px}
       .hero-tag{display:inline-block;background:rgba(217,90,30,.16);border:1px solid rgba(240,140,80,.6);
         color:#ffc9a8;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;margin-bottom:18px}
@@ -246,7 +244,6 @@
       footer.site .f-cols{display:flex;gap:28px;flex-wrap:wrap;justify-content:space-between}
       footer.site a{color:#d7e4ee;text-decoration:none}
       footer.site a:hover{color:#fff}
-      .hero-note{font-size:12px;color:#8fa9bd;margin:20px 0 0}
       .about-photos figure{margin:0;display:flex;flex-direction:column;min-height:0}
       .about-photos figure img{flex:1;min-height:0}
       .about-photos figcaption{font-size:12.5px;color:var(--muted);padding-top:6px}
@@ -406,21 +403,18 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
     <main id="top">
       <!-- HERO -->
       <div class="hero">
-        <img class="hero-bg" data-img="hero" loading="eager" fetchpriority="high" alt="模切加工车间全景（示意图）— Illustrative image: die-cutting workshop" />
-        <div class="hero-shade"></div>
         <div class="wrap">
           <div class="hero-inner">
             <span class="hero-tag" data-i18n="heroTag">保护膜领衔 · 模切电子辅料</span>
-            <h1 data-i18n="heroTitle">东莞市庆寻亿新材料有限公司</h1>
+            <h1 data-i18n="heroTitle">按图定制电子用保护膜</h1>
             <p class="hero-en" id="heroAltName">Dongguan Qingxunyi New Material Co., Ltd.</p>
-            <p class="hero-sub" data-i18n="heroSub">为消费电子与汽车电子制造商按图模切，公差±0.1mm，48小时打样</p>
-            <p class="hero-desc" data-i18n="heroDesc">主推保护膜，配套3M背胶、EVA泡棉、PC绝缘麦拉片、青稞纸、硅胶防滑垫、高温胶带——把图纸发给我们，从评估报价、打样到量产交付，一站完成。</p>
+            <p class="hero-sub" data-i18n="heroSub">为消费电子和汽车电子制造商配套模切辅料，支持来图评估、打样和小批量试单。</p>
+            <p class="hero-desc" data-i18n="heroDesc">还可配套3M背胶、EVA泡棉、PC绝缘麦拉片、青稞纸、硅胶防滑垫和高温胶带。</p>
             <div class="hero-cta">
               <a class="btn btn-accent" href="#contact" data-i18n="heroCta1">发图纸询价</a>
               <a class="btn btn-ghost" href="#products" data-i18n="heroCta2">查看产品</a>
               <a class="btn btn-ghost" href="Qingxunyi-Capability-Sheet.pdf" download onclick="if(typeof gtag==='function')gtag('event','download_capability_sheet')" data-i18n="heroCta3">下载能力规格表</a>
             </div>
-            <p class="hero-note" data-i18n="imgNote">图片为示意图</p>
           </div>
         </div>
         <div class="spec-strip">
@@ -440,9 +434,6 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
 <div class="trust-bar">
 <div class="wrap">
 <div class="trust-grid">
-<span class="trust-item"><span class="tick">✓</span><span data-i18n="trust1">公差 ±0.1mm</span></span>
-<span class="trust-item"><span class="tick">✓</span><span data-i18n="trust2">48小时打样</span></span>
-<span class="trust-item"><span class="tick">✓</span><span data-i18n="trust3">24小时回复报价</span></span>
 <span class="trust-item"><span class="tick">✓</span><span data-i18n="trust4">按图定制 · 图纸保密</span></span>
 <span class="trust-item"><span class="tick">✓</span><span data-i18n="trust5">DFM 看图建议</span></span>
 <span class="trust-item"><button type="button" data-entry="video" data-i18n="trustVideo">可预约视频看加工现场 →</button></span>
@@ -937,9 +928,9 @@ qrFoot:{zh:'微信 / 电话：181-2282-8313',en:'WeChat / Phone: +86 181-2282-83
 detailBtn:{zh:'查看详情',en:'Details'},
 appsLabel:{zh:'典型应用',en:'Typical Applications'},
 heroTag:{zh:'保护膜领衔 · 模切电子辅料',en:'Protective Film First · Die-Cut Electronic Materials'},
-heroTitle:{zh:'东莞市庆寻亿新材料有限公司',en:'Dongguan Qingxunyi New Material Co., Ltd.'},
-heroSub:{zh:'为消费电子与汽车电子制造商按图模切，公差±0.1mm，48小时打样',en:'Custom die-cut parts for consumer-electronics and automotive-electronics manufacturers — ±0.1mm tolerance, 48-hour sampling'},
-heroDesc:{zh:'主推保护膜，配套3M背胶、EVA泡棉、PC绝缘麦拉片、青稞纸、硅胶防滑垫、高温胶带——把图纸发给我们，从评估报价、打样到量产交付，一站完成。',en:'Protective film leads, with 3M adhesive, EVA foam, PC insulation Mylar, barley paper, silicone pads and high-temperature tape in the same basket — send us your drawing and we handle quotation, sampling and mass production.'},
+heroTitle:{zh:'按图定制电子用保护膜',en:'Custom Die-Cut Protective Film for Electronics'},
+heroSub:{zh:'为消费电子和汽车电子制造商配套模切辅料，支持来图评估、打样和小批量试单。',en:'For consumer and automotive electronics manufacturers. Send your drawing for review, sampling and small-batch trial orders.'},
+heroDesc:{zh:'还可配套3M背胶、EVA泡棉、PC绝缘麦拉片、青稞纸、硅胶防滑垫和高温胶带。',en:'We also supply die-cut 3M adhesive tape, EVA foam, PC insulation film, insulation paper, silicone pads and high-temperature tape.'},
 heroCta1:{zh:'发图纸询价',en:'Send Drawing for a Quote'},
 heroCta2:{zh:'查看产品',en:'View Products'},
 heroCta3:{zh:'下载能力规格表',en:'Capability Sheet (PDF)'},
