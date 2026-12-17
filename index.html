@@ -79,7 +79,7 @@
         --shadow:0 1px 2px rgba(15,35,52,.06),0 8px 24px rgba(15,35,52,.06);
         color-scheme:light;
       }
-      @media (prefers-color-scheme: dark){
+      @media (max-width:0px){
         :root{
           --bg:#0d151c; --surface:#15222d; --surface2:#1b2c3a;
           --ink:#e9eff4; --muted:#9db0c0; --line:#2b3f50;
@@ -124,7 +124,7 @@
       .btn-ghost:hover{border-color:#fff}
       .btn-steel{background:var(--steel);color:#fff}
       .btn-outline{background:transparent;color:var(--steel);border-color:var(--line)}
-      @media (prefers-color-scheme: dark){.btn-outline{color:var(--ink)}}
+      @media (max-width:0px){.btn-outline{color:var(--ink)}}
       nav.mainnav{display:flex;gap:2px;flex-wrap:wrap;padding:2px 0 8px}
       nav.mainnav a{color:#d7e4ee;text-decoration:none;font-size:14.5px;font-weight:500;
         padding:9px 12px;border-radius:5px;min-height:40px;display:inline-flex;align-items:center}
@@ -224,9 +224,9 @@
       .form-note{font-size:13px;color:var(--muted);background:var(--chip);border-radius:7px;padding:10px 12px;margin:4px 0 16px}
       .form-msg{display:none;margin-top:14px;border-radius:7px;padding:12px 14px;font-size:14.5px}
       .form-msg.ok{display:block;background:#e7f4ea;color:#14532d;border:1px solid #9fd3ab}
-      @media (prefers-color-scheme: dark){.form-msg.ok{background:#123324;color:#b9e8c8;border-color:#2c5c40}}
+      @media (max-width:0px){.form-msg.ok{background:#123324;color:#b9e8c8;border-color:#2c5c40}}
       .form-msg.err{display:block;background:#fbeaea;color:#7f1d1d;border:1px solid #e5aaaa}
-      @media (prefers-color-scheme: dark){.form-msg.err{background:#3a1717;color:#f3c2c2;border-color:#6b3232}}
+      @media (max-width:0px){.form-msg.err{background:#3a1717;color:#f3c2c2;border-color:#6b3232}}
       .contact-card{background:var(--steel-deep);color:#e8f0f6;border-radius:12px;padding:24px}
       .contact-card h3{margin:0 0 16px;font-size:19px;color:#fff}
       .cc-row{display:flex;gap:12px;padding:12px 0;border-top:1px solid rgba(255,255,255,.14)}
@@ -364,13 +364,35 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
       gtag('js', new Date());
       gtag('config', 'G-3GDXPHQQZ3');
     </script>
-  </head>
+  <style>
+html[lang=en] .z,html[lang^=zh] .e{display:none!important}
+:root{--bg:#f5f7fa;--accent:#1057df;--steel:#102641;--steel-deep:#08172b;--shadow:none;--chip:#e6efff}
+body{font-family:Arial,"PingFang SC","Microsoft Yahei",sans-serif}
+header.site>.wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.topbar{flex:1}.mainnav{border:0;gap:14px}.top-phone,.prod-use{display:none}
+.qx{background:radial-gradient(ellipse at 75% 40%,#153b68,transparent 51%),#08172b;color:white}
+.split{display:grid;grid-template-columns:1fr 1.04fr;align-items:center;padding-block:46px;gap:18px}
+.qx small,.qx button{color:#81f0dd;font:12px monospace;letter-spacing:1px}
+.qx h1{font:700 clamp(38px,4.7vw,68px)/1.13 Arial,sans-serif;letter-spacing:-.04em;margin:24px 0;color:white}
+.qx p{color:#c6d6e8;font-size:17px;max-width:465px;line-height:1.75;margin:0 0 30px}
+.qx a{color:white;display:inline-block;font-weight:bold}.qx a.go{background:#82f5dc;color:#061d33;border-radius:6px;padding:14px 21px;margin-right:22px}.qx a:hover{opacity:.82}.pdf{margin-top:20px}.pdf a{font:13px Arial;color:#bfd0e5}
+.qx figure{margin:0;text-align:center}.qx svg{width:100%;display:block}.qx button{background:none;padding:9px;border:0;cursor:pointer}
+#layer{transition:transform .65s}.flat #layer{transform:translateY(110px)}
+.spec-strip{background:#0c213b}.spec b{font:700 24px Arial}.spec span{color:#c5d6eb}
+#products{padding-top:48px}.prod{border-radius:8px;box-shadow:none}.prod:hover{border-color:#1057df}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.filters button{font:inherit;font-size:14px;border:1px solid #ccd6e2;background:white;color:#102641;border-radius:30px;padding:8px 16px;cursor:pointer}.filters [aria-pressed=true]{color:white;background:#123052}
+.prod[hidden]{display:none!important}
+details.fold{border-bottom:1px solid #cfd8e3;padding:20px 0}details.fold>summary{cursor:pointer;font-weight:bold;font-size:19px}details.fold section.block{padding:18px 0}details.fold .wrap{padding-inline:0}
+@media(max-width:950px){header.site>.wrap{display:block}.mainnav{display:flex;justify-content:space-between;gap:0}.mainnav a{font-size:13px;padding:7px 2px}.split{padding-block:36px}.brand-en{display:none}.qx p{font-size:15px}}
+@media(max-width:740px){.split{grid-template-columns:1fr;gap:0}.qx figure{width:min(100%,350px);margin:auto}.qx h1{font-size:42px;margin:16px 0}.qx p{margin-bottom:20px}.qx a.go{margin-right:14px}.qx a{font-size:14px}.pdf{margin-top:14px}.brand-name{font-size:14px}.spec b{font-size:19px}.spec{padding:12px}.filters button{padding:7px 12px}}
+@media(prefers-reduced-motion:reduce){#layer{transition:none}}
+</style><style>@media(max-width:740px){.topbar{gap:5px;flex-wrap:nowrap}.brand{gap:6px}.brand-mark{width:34px;height:34px;flex-basis:34px}.lang-toggle button{padding:6px 9px}.brand-name{font-size:clamp(12px,3.5vw,14px)}.brand br{display:none}nav.mainnav a{font-size:13px;padding:7px 3px}.split{padding-block:24px}.qx figure{max-width:300px}}.qx a{text-decoration:none}.qx a:hover{text-decoration:underline}nav.mainnav{justify-content:space-between}html{scroll-behavior:auto}</style></head>
   <body>
     <header class="site">
       <div class="wrap">
         <div class="topbar">
           <a class="brand" href="#top" aria-label="Qingxunyi">
-            <img class="brand-mark" src="images/qingxunyi-logo-final.webp" alt="庆寻亿 Qingxunyi logo" width="46" height="46" />
+            <img class="brand-mark" onerror="this.hidden=true;this.style.display='none'" src="images/qingxunyi-logo-final.webp" alt="庆寻亿 Qingxunyi logo" width="46" height="46" />
             <span>
               <span class="brand-name" data-i18n="brandName">东莞市庆寻亿新材料有限公司</span><br />
               <span class="brand-en">Dongguan Qingxunyi New Material Co., Ltd.</span>
@@ -385,16 +407,16 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
           </div>
         </div>
         <nav class="mainnav" aria-label="Main">
-          <a href="#top" data-i18n="navHome">首页</a>
+          
           <a href="#products" data-i18n="navProducts">产品中心</a>
           <a href="#materials" data-i18n="navMaterials">选材指南</a>
- <a href="#factory" data-i18n="navFactory">加工能力</a>
+ 
           <a href="#qc" data-i18n="navQc">品控</a>
-          <a href="#industries" data-i18n="navIndustries">应用行业</a>
-          <a href="#process" data-i18n="navProcess">合作流程</a>
-          <a href="#guide" data-i18n="navGuide">询价指南</a>
-          <a href="#about" data-i18n="navAbout">关于我们</a>
-          <a href="#faq" data-i18n="navFaq">常见问题</a>
+          
+          
+          
+          
+          
           <a href="#contact" data-i18n="navContact">询盘联系</a>
         </nav>
       </div>
@@ -402,22 +424,23 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
 
     <main id="top">
       <!-- HERO -->
-      <div class="hero">
-        <div class="wrap">
-          <div class="hero-inner">
-            <span class="hero-tag" data-i18n="heroTag">保护膜领衔 · 模切电子辅料</span>
-            <h1 data-i18n="heroTitle">按图定制电子用保护膜</h1>
-            <p class="hero-en" id="heroAltName">Dongguan Qingxunyi New Material Co., Ltd.</p>
-            <p class="hero-sub" data-i18n="heroSub">为消费电子和汽车电子制造商配套模切辅料，支持来图评估、打样和小批量试单。</p>
-            <p class="hero-desc" data-i18n="heroDesc">还可配套3M背胶、EVA泡棉、PC绝缘麦拉片、青稞纸、硅胶防滑垫和高温胶带。</p>
-            <div class="hero-cta">
-              <a class="btn btn-accent" href="#contact" data-i18n="heroCta1">发图纸询价</a>
-              <a class="btn btn-ghost" href="#products" data-i18n="heroCta2">查看产品</a>
-              <a class="btn btn-ghost" href="Qingxunyi-Capability-Sheet.pdf" download onclick="if(typeof gtag==='function')gtag('event','download_capability_sheet')" data-i18n="heroCta3">下载能力规格表</a>
-            </div>
-          </div>
-        </div>
-        <div class="spec-strip">
+      <div class="qx"><div class="wrap split"><div>
+<small>QXY　 /　 MATERIALS　 01 — 08</small><h1><span class="z">电子保护膜<br>按图精密模切</span><span class="e">Custom die-cut<br>protective film</span></h1>
+<p class="z">为消费电子和汽车电子装配选配保护膜。告诉我们贴在哪里、多久后撕除，我们会同加工伙伴评估膜材、开孔与撕手位置。</p>
+<p class="e">For consumer and automotive electronics. Tell us the surface and peel time. We’ll review film options, cutouts and pull tabs with our converting partners.</p>
+<a class="go" href="#contact"><span class="z">发图纸询价</span><span class="e">Request a quote</span>　↗</a><a class="more" href="#products"><span class="z">按用途选材</span><span class="e">Find a material</span>　↓</a>
+<div class="pdf"><a href="Qingxunyi-Capability-Sheet.pdf" download onclick="if(typeof gtag==='function')gtag('event','download_capability_sheet')">↓　<span class="z">下载能力规格表</span><span class="e">Capability sheet</span>　 PDF</a></div></div>
+<figure><svg viewBox="0 0 560 436" role="img" aria-label="保护膜与面板分层示意 / Film and panel diagram">
+<defs><linearGradient id="film" x2="1" y2=".6"><stop stop-color="#efffff"/><stop offset=".22" stop-color="#57cffe" stop-opacity=".62"/><stop offset=".5" stop-color="#0060ee" stop-opacity=".48"/><stop offset=".66" stop-color="#4aa2ff" stop-opacity=".7"/><stop offset=".71" stop-color="#befaff" stop-opacity=".92"/><stop offset="1" stop-color="#1482ff" stop-opacity=".48"/></linearGradient>
+<linearGradient id="glass" x2=".7" y2="1"><stop stop-color="#507aaa"/><stop offset=".44" stop-color="#152b49"/><stop offset=".47" stop-color="#26476c"/><stop offset="1" stop-color="#080e1a"/></linearGradient>
+<pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#89bdff" opacity=".38"/></pattern>
+<g id="pane" transform="matrix(.9 -.38 .87 .47 40 200)"><rect width="345" height="184" rx="24"/><rect x="16" y="69" width="12" height="46" rx="6" fill="#0a182e"/><circle cx="22" cy="52" r="5" fill="#071834"/></g></defs>
+<path fill="url(#dots)" d="M0 0H560V436H0z"/>
+<g stroke="#769ab9"><use href="#pane" y="124" fill="#060e19"/><use href="#pane" y="118" fill="#435976"/><use href="#pane" y="112" fill="url(#glass)"/></g>
+<path d="M53 208v104M351 76v108M500 152v112M206 277v112" stroke="#75baff" stroke-dasharray="4 6"/>
+<g id="layer" stroke="#adf6ff" stroke-width="1.6"><use href="#pane" fill="url(#film)"/><path d="M416 105l35 -15q5 -2 11 1l21 12q5 3 0 6l-34 14" fill="#74edda"/></g>
+<g fill="none" stroke="#91ebff"><path d="M103 184V72H39M454 344h62v-51"/></g><g fill="#cbf7ff" font-family="monospace" font-size="13"><text x="39" y="62">01 / FILM</text><text x="419" y="364">02 / PANEL</text></g></svg>
+<button id="stack" type="button" aria-pressed="false"><span class="z">分层示意 · 切换贴合</span><span class="e">Diagram · Toggle layers</span>　↕</button></figure></div><span hidden id="heroAltName"></span><div class="spec-strip">
           <div class="wrap">
             <div class="spec-grid">
               <div class="spec"><b class="cond">±0.1mm</b><span data-i18n="spec1">精密模切公差</span></div>
@@ -430,19 +453,7 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
       </div>
 
      
-<!-- TRUST BAR -->
-<div class="trust-bar">
-<div class="wrap">
-<div class="trust-grid">
-<span class="trust-item"><span class="tick">✓</span><span data-i18n="trust4">按图定制 · 图纸保密</span></span>
-<span class="trust-item"><span class="tick">✓</span><span data-i18n="trust5">DFM 看图建议</span></span>
-<span class="trust-item"><button type="button" data-entry="video" data-i18n="trustVideo">可预约视频看加工现场 →</button></span>
-</div>
-</div>
-</div>
-
- <!-- PRODUCTS -->
-      <section class="block" id="products">
+<section class="block" id="products">
         <div class="wrap">
           <div class="sec-head">
             <div class="sec-rule"></div>
@@ -453,25 +464,9 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
             <img data-img="parts" loading="lazy" alt="模切件平铺展示：泡棉垫圈、绝缘片、硅胶垫与高温胶带（示意图）— Illustrative image: array of die-cut parts" loading="lazy" />
             <figcaption data-i18n="capParts">示意图：模切件平铺——泡棉密封圈、绝缘片、背胶件、硅胶垫与高温胶带</figcaption>
           </figure>
-          <div class="prod-grid" id="prodGrid"></div>
+          <div class="filters"><button aria-pressed="true" data-pick="01234567"><span class="z">全部</span><span class="e">All</span></button><button aria-pressed="false" data-pick="06"><span class="z">防刮与遮蔽</span><span class="e">Protect</span></button><button aria-pressed="false" data-pick="1"><span class="z">粘接</span><span class="e">Bond</span></button><button aria-pressed="false" data-pick="25"><span class="z">缓冲与防滑</span><span class="e">Cushion</span></button><button aria-pressed="false" data-pick="34"><span class="z">绝缘</span><span class="e">Insulate</span></button><button aria-pressed="false" data-pick="7"><span class="z">来图加工</span><span class="e">Custom</span></button></div><div class="prod-grid" id="prodGrid"><a href="products/protective-film.html">定制保护膜 / protective film</a><a href="products/3m-adhesive-tape.html">3M 背胶 / 3m adhesive tape</a><a href="products/eva-foam.html">EVA 泡棉 / eva foam</a><a href="products/pc-mylar-insulation.html">PC 绝缘片 / pc mylar insulation</a><a href="products/barley-paper.html">青稞纸 / barley paper</a><a href="products/silicone-pad.html">硅胶垫 / silicone pad</a><a href="products/high-temp-tape.html">高温胶带 / high temp tape</a><a href="products/die-cutting-service.html">模切加工 / die cutting service</a></div>
         </div>
-      </section>
-
-     
-<!-- LABEL SUBLINE (packaging basket, not facade) -->
-      <section class="block" id="labels">
-        <div class="wrap">
-          <div class="sec-head">
-            <div class="sec-rule"></div>
-            <h2 data-i18n="labelTitle">包装子线：不干胶标签</h2>
-            <p data-i18n="labelSub">与保护膜同一买家篮子的配套品类：电子铭牌/条码追溯标签、卷装自动贴标、日化与食品标签、吊卡、说明书。交期与价格以客户样品/规格为准，先发样品图与规格再报价。</p>
-          </div>
-          <p><a class="btn btn-steel" href="en/custom-self-adhesive-labels.html" data-i18n="labelBtn">查看不干胶标签页 →</a></p>
-        </div>
-      </section>
-
-<!-- MATERIAL SELECTION MATRIX -->
-<section class="block" id="materials">
+      </section><div class="wrap"><details class="fold"><summary><span class="z">选材对照与技术指南</span><span class="e">Material comparisons & guides</span></summary><section class="block" id="materials">
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-rule"></div>
@@ -489,10 +484,20 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
 </table>
 </div>
 </div>
-</section>
-
- <!-- FACTORY -->
-      <section class="block" id="factory">
+</section><section class="block" id="guides">
+        <div class="wrap">
+          <div class="sec-head"><div class="sec-rule"></div>
+            <h2>选材对比指南 · Material Guides</h2>
+            <p>先看对比再发图纸，报价更快更准。Compare first, then send your drawing.</p>
+          </div>
+          <ul>
+            <li><a href="guides/how-to-order-die-cut-parts.html">模切件怎么下单：图纸、打样、量产三步 · How to Order Custom Die-Cut Parts</a></li>
+            <li><a href="guides/eva-foam-vs-silicone-pad.html">EVA泡棉还是硅胶垫？ · EVA Foam vs Silicone Pad</a></li>
+            <li><a href="guides/pc-mylar-vs-barley-paper.html">PC麦拉片还是青稞纸？ · PC Mylar vs Barley Paper</a></li>
+            <li><a href="guides/protective-film-vs-masking-tape.html">保护膜还是高温遮蔽胶带？ · Protective Film vs Masking Tape</a></li>
+          </ul>
+        </div>
+      </section></details><details class="fold"><summary><span class="z">加工协作与质量检查</span><span class="e">Converting & quality checks</span></summary><section class="block" id="factory">
         <div class="wrap">
           <div class="sec-head">
             <div class="sec-rule"></div>
@@ -511,22 +516,7 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
           </div>
           <div class="cap-grid" id="capGrid"></div>
         </div>
-      </section>
-
-      <!-- WHY US -->
-      <section class="block" id="why">
-        <div class="wrap">
-          <div class="sec-head">
-            <div class="sec-rule"></div>
-            <h2 data-i18n="whyTitle">为什么选庆寻亿</h2>
-            <p data-i18n="whySub">辅料虽小，装错一片就可能整批返工。我们把速度、精度和沟通都做在前面，让您下单前就心里有数。</p>
-          </div>
-          <div class="why-grid" id="whyGrid"></div>
-        </div>
-      </section>
-
-      <!-- QC -->
-      <section class="block" id="qc">
+      </section><section class="block" id="qc">
         <div class="wrap">
           <div class="sec-head">
             <div class="sec-rule"></div>
@@ -541,22 +531,7 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
             <ol class="qc-steps" id="qcSteps"></ol>
           </div>
         </div>
-      </section>
-
-      <!-- INDUSTRIES -->
-      <section class="block" id="industries">
-        <div class="wrap">
-          <div class="sec-head">
-            <div class="sec-rule"></div>
-            <h2 data-i18n="indTitle">应用行业</h2>
-            <p data-i18n="indSub">我们为以下六大行业供应模切电子辅料。</p>
-          </div>
-          <div class="ind-grid" id="indGrid"></div>
-        </div>
-      </section>
-
-      <!-- PROCESS -->
-      <section class="block" id="process">
+      </section><section class="block" id="process">
         <div class="wrap">
           <div class="sec-head">
             <div class="sec-rule"></div>
@@ -565,25 +540,16 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
           </div>
           <div class="steps" id="stepsGrid"></div>
         </div>
-      </section>
-
-      <!-- RFQ GUIDE -->
-      <section class="block" id="guide">
+      </section></details><details class="fold"><summary><span class="z">行业应用与公司介绍</span><span class="e">Applications & company</span></summary><section class="block" id="industries">
         <div class="wrap">
           <div class="sec-head">
             <div class="sec-rule"></div>
-            <h2 data-i18n="guideTitle">询价指南</h2>
-            <p data-i18n="guideSub">资料越全，报价越快越准。发图纸时带上这五项，我们收到后 24 小时内回复报价、48 小时出样。</p>
+            <h2 data-i18n="indTitle">应用行业</h2>
+            <p data-i18n="indSub">我们为以下六大行业供应模切电子辅料。</p>
           </div>
-          <div class="guide-card">
-            <ul class="guide-list" id="guideList"></ul>
-            <p class="guide-note" data-i18n="guideNote">没有正式图纸也没关系：先发一张尺寸草图或实物照片，我们帮您确认结构再出图评估。着急的话，直接扫下方微信二维码发图纸最快。</p>
-          </div>
+          <div class="ind-grid" id="indGrid"></div>
         </div>
-      </section>
-
-      <!-- ABOUT -->
-      <section class="block" id="about">
+      </section><section class="block" id="about">
         <div class="wrap">
           <div class="sec-head">
             <div class="sec-rule"></div>
@@ -613,26 +579,28 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
             </div>
           </div>
         </div>
-      </section>
-
-      <!-- GUIDES -->
-      <section class="block" id="guides">
+      </section><section class="block" id="why">
         <div class="wrap">
-          <div class="sec-head"><div class="sec-rule"></div>
-            <h2>选材对比指南 · Material Guides</h2>
-            <p>先看对比再发图纸，报价更快更准。Compare first, then send your drawing.</p>
+          <div class="sec-head">
+            <div class="sec-rule"></div>
+            <h2 data-i18n="whyTitle">为什么选庆寻亿</h2>
+            <p data-i18n="whySub">辅料虽小，装错一片就可能整批返工。我们把速度、精度和沟通都做在前面，让您下单前就心里有数。</p>
           </div>
-          <ul>
-            <li><a href="guides/how-to-order-die-cut-parts.html">模切件怎么下单：图纸、打样、量产三步 · How to Order Custom Die-Cut Parts</a></li>
-            <li><a href="guides/eva-foam-vs-silicone-pad.html">EVA泡棉还是硅胶垫？ · EVA Foam vs Silicone Pad</a></li>
-            <li><a href="guides/pc-mylar-vs-barley-paper.html">PC麦拉片还是青稞纸？ · PC Mylar vs Barley Paper</a></li>
-            <li><a href="guides/protective-film-vs-masking-tape.html">保护膜还是高温遮蔽胶带？ · Protective Film vs Masking Tape</a></li>
-          </ul>
+          <div class="why-grid" id="whyGrid"></div>
         </div>
-      </section>
-
-      <!-- FAQ -->
-      <section class="block" id="faq">
+      </section></details><details class="fold"><summary><span class="z">询价准备与常见问题</span><span class="e">RFQ checklist & FAQ</span></summary><section class="block" id="guide">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="sec-rule"></div>
+            <h2 data-i18n="guideTitle">询价指南</h2>
+            <p data-i18n="guideSub">资料越全，报价越快越准。发图纸时带上这五项，我们收到后 24 小时内回复报价、48 小时出样。</p>
+          </div>
+          <div class="guide-card">
+            <ul class="guide-list" id="guideList"></ul>
+            <p class="guide-note" data-i18n="guideNote">没有正式图纸也没关系：先发一张尺寸草图或实物照片，我们帮您确认结构再出图评估。着急的话，直接扫下方微信二维码发图纸最快。</p>
+          </div>
+        </div>
+      </section><section class="block" id="faq">
         <div class="wrap">
           <div class="sec-head">
             <div class="sec-rule"></div>
@@ -641,10 +609,16 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
           </div>
           <div class="faq-list" id="faqList"></div>
         </div>
-      </section>
-
-      <!-- CONTACT -->
-      <section class="block" id="contact" style="padding-bottom:8px">
+      </section></details><details class="fold"><summary><span class="z">包装配套 · 标签</span><span class="e">Packaging labels</span></summary><section class="block" id="labels">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="sec-rule"></div>
+            <h2 data-i18n="labelTitle">包装子线：不干胶标签</h2>
+            <p data-i18n="labelSub">与保护膜同一买家篮子的配套品类：电子铭牌/条码追溯标签、卷装自动贴标、日化与食品标签、吊卡、说明书。交期与价格以客户样品/规格为准，先发样品图与规格再报价。</p>
+          </div>
+          <p><a class="btn btn-steel" href="en/custom-self-adhesive-labels.html" data-i18n="labelBtn">查看不干胶标签页 →</a></p>
+        </div>
+      </section></details></div><section class="block" id="contact" style="padding-bottom:8px">
         <div class="wrap">
           <div class="sec-head">
             <div class="sec-rule"></div>
@@ -895,7 +869,7 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
 </nav>
 
 <script>
-var LANG = 'zh';
+var LANG = (new URLSearchParams(location.search).get('lang')||navigator.language).startsWith('zh')?'zh':'en';
 
 var I18N = {
 brandName:{zh:'东莞市庆寻亿新材料有限公司',en:'Dongguan Qingxunyi New Material Co., Ltd.'},
@@ -943,7 +917,7 @@ labelTitle:{zh:'包装子线：不干胶标签',en:'Packaging Sub-Line: Self-Adh
 labelSub:{zh:'与保护膜同一买家篮子的配套品类：电子铭牌/条码追溯标签、卷装自动贴标、日化与食品标签、吊卡、说明书。交期与价格以客户样品/规格为准，先发样品图与规格再报价。',en:'A companion line in the same buyer basket as protective film: electronic nameplate and barcode traceability labels, roll labels for automatic labeling, daily-chemical and food labels, hang tags and manuals. Lead time and price are confirmed against your sample and specification — send a sample photo and specs first for a quotation.'},
 labelBtn:{zh:'查看不干胶标签页 →',en:'View Self-Adhesive Labels →'},
 prodTitle:{zh:'产品中心',en:'Products'},
-prodSub:{zh:'保护膜领衔，八大类模切电子辅料全部支持按图定制。点「查看详情」看材料特性与典型应用；点「咨询这款产品」，产品名会自动带入下方询盘表单。',en:'Protective film first — eight categories of die-cut electronic materials, all custom-made to your drawing. Expand "Details" for material properties and typical applications, or click "Ask About This Product" and the product name is filled into the inquiry form below automatically.'},
+prodSub:{zh:'按用途筛选。选择产品后，询价表会自动填入品名。',en:'Filter by application. Choose a part to prefill your quote request.'},
 indTitle:{zh:'应用行业',en:'Industries We Serve'},
 indSub:{zh:'我们为以下六大行业供应模切电子辅料。',en:'We supply die-cut electronic materials to the following six industries.'},
 procTitle:{zh:'合作流程',en:'How It Works'},
@@ -1550,5 +1524,20 @@ imgs.forEach(fill);
 }
 })();
 </script>
-<script>(function(){var bp=document.createElement('script');var curProtocol=window.location.protocol.split(':')[0];if(curProtocol==='https'){bp.src='https://zz.bdstatic.com/linksubmit/push.js';}else{bp.src='http://push.zhanzhang.baidu.com/push.js';}var s=document.getElementsByTagName('script')[0];s.parentNode.insertBefore(bp,s);})();</script></body>
+<script>(function(){var bp=document.createElement('script');var curProtocol=window.location.protocol.split(':')[0];if(curProtocol==='https'){bp.src='https://zz.bdstatic.com/linksubmit/push.js';}else{bp.src='http://push.zhanzhang.baidu.com/push.js';}var s=document.getElementsByTagName('script')[0];s.parentNode.insertBefore(bp,s);})();</script><script>
+(function(){
+const stack=document.querySelector('#stack');
+stack.onclick=()=>stack.setAttribute('aria-pressed',stack.parentNode.classList.toggle('flat'));
+const filters=document.querySelectorAll('[data-pick]');
+filters.forEach(b=>b.onclick=()=>{
+filters.forEach(x=>x.setAttribute('aria-pressed',x===b));
+document.querySelectorAll('#prodGrid .prod').forEach((el,i)=>el.hidden=!b.dataset.pick.includes(i));
+if(typeof gtag==='function')gtag('event','material_filter',{group_id:b.dataset.pick})
+});
+new MutationObserver(()=>filters.forEach((b,i)=>b.setAttribute("aria-pressed",!i))).observe(document.querySelector('#prodGrid'),{childList:true});
+function expand(hash){let el=document.getElementById(hash.slice(1)),d=el&&el.closest('.fold');if(d){d.open=true;requestAnimationFrame(()=>el.scrollIntoView())}}
+document.addEventListener('click',evt=>{let a=evt.target.closest('a');if(!a)return;if(a.hash)expand(a.hash);if(typeof gtag==='function'&&a.hash==='#contact')gtag('event','rfq_open')},true);
+expand(location.hash);
+})();
+</script></body>
 </html>
