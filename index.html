@@ -694,7 +694,7 @@ color:#fff;font-weight:800;text-decoration:none;font-size:15px}
               <div class="field">
                 <label for="fFile" data-i18n="lbFile">上传图纸</label>
                 <input id="fFile" name="drawing" type="file" accept=".pdf,.dwg,.dxf,.ai,.cdr,.jpg,.jpeg,.png,.zip,.rar,.step,.stp,.iges,.igs" />
-                <div class="hint" data-i18n="fileHint">图纸会随表单直接上传，最大 30MB。支持 PDF / DWG / DXF / AI / CDR / 图片 / 压缩包等格式。</div>
+                <div class="hint" data-i18n="fileHint">图纸会随表单直接上传，最大 10MB（更大请发邮件）。支持 PDF / DWG / DXF / AI / CDR / 图片 / 压缩包等格式。</div>
               </div>
               <div class="form-note" data-i18n="formNote">提交后请留意下方收件状态提示，我们一般 24 小时内回复。如未能确认收件，请直接拨打 181-2282-8313 或发邮件至 sales@qingxunyi.com。</div>
               <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden"><label>Website<input id="fWebsite" name="website" type="text" tabindex="-1" autocomplete="off" /></label></div>
@@ -961,7 +961,7 @@ lbQty:{zh:'需求数量',en:'Quantity'},
 lbLead:{zh:'交期要求',en:'Lead-Time Requirement'},
 lbMsg:{zh:'需求描述',en:'Requirement Details'},
 lbFile:{zh:'上传图纸',en:'Drawing Upload'},
-fileHint:{zh:'图纸会随表单直接上传，最大 30MB。支持 PDF / DWG / DXF / AI / CDR / 图片 / 压缩包等格式。',en:'Your drawing uploads with the form, up to 30MB. PDF / DWG / DXF / AI / CDR / images / archives are all fine.'},
+fileHint:{zh:'图纸会随表单直接上传，最大 10MB（更大请发邮件）。支持 PDF / DWG / DXF / AI / CDR / 图片 / 压缩包等格式。',en:'Your drawing uploads with the form, up to 10MB (email larger files). PDF / DWG / DXF / AI / CDR / images / archives are all fine.'},
 formNote:{zh:'提交后请留意下方收件状态提示，我们一般 24 小时内回复。如未能确认收件，请直接拨打 181-2282-8313 或发邮件至 sales@qingxunyi.com。',en:'Check the delivery status below after submitting. We usually reply within 24 hours. If delivery is unconfirmed, call +86 181-2282-8313 or email sales@qingxunyi.com directly.'},
 submitBtn:{zh:'提交询盘',en:'Submit Inquiry'},
 ccTitle:{zh:'直接联系',en:'Contact Directly'},
@@ -1315,9 +1315,10 @@ e.preventDefault();
 if (this.querySelector('button[type=submit]').disabled) return;
 var _hp = document.getElementById('fWebsite');
 if (_hp && _hp.value) {
+/* honeypot: silent, send nothing, fire no event */
 var warning = document.getElementById('formMsg');
 warning.className = 'form-msg err';
-warning.textContent = LANG==='zh' ? '表单未发送，请关闭自动填充后重试或发邮件至 sales@qingxunyi.com。' : 'Form not sent. Disable autofill or email sales@qingxunyi.com.';
+warning.textContent = LANG==='zh' ? '已尝试发送，暂时无法确认收件。内容已保留。急单请致电，或改用邮件并重新附上图纸。' : 'Delivery unconfirmed. Your entries are preserved. For urgent requests, call or email us and reattach your drawing.';
 return;
 }
 var name = document.getElementById('fName').value.trim();
@@ -1337,16 +1338,27 @@ box.className = 'form-msg err';
 box.textContent = LANG==='zh'? '请填写邮箱/电话，方便我们回复您。': 'Please fill in your email/phone so we can reply to you.';
 return;
 }
-if (file && file.size > 30*1024*1024){
+if (file && file.size > 10*1024*1024){
 box.className = 'form-msg err';
-box.textContent = LANG==='zh'? '图纸文件超过 30MB，请压缩后重发，或直接发邮件至 sales@qingxunyi.com。': 'The drawing is over 30MB. Please compress it and retry, or email it to sales@qingxunyi.com directly.';
+box.textContent = LANG==='zh'? '图纸文件超过 10MB，请压缩后重发，或直接发邮件至 sales@qingxunyi.com。': 'The drawing is over 10MB. Please compress it and retry, or email it to sales@qingxunyi.com directly.';
 return;
 }
 btn.disabled = true;
+var inquiryId = 'QXY-' + Date.now().toString(36).toUpperCase() + '-' + Math.random().toString(36).slice(2,8).toUpperCase();
+var leadFired = false;
+if (typeof gtag === 'function') gtag('event','inquiry_attempt',{product:productText, inquiry_id:inquiryId});
 box.className = 'form-msg ok';
-box.textContent = LANG==='zh'? '正在提交询盘……': 'Submitting your inquiry…';
+var submitStart = Date.now();
+box.textContent = LANG==='zh'? '正在提交询盘……（大文件请勿关闭页面）': 'Submitting your inquiry… (please keep this page open for large files)';
+var elapsedTimer = setInterval(function(){
+var sec = Math.round((Date.now()-submitStart)/1000);
+box.textContent = (LANG==='zh'? '正在提交询盘……已用 '+sec+' 秒（大文件请勿关闭页面）' : 'Submitting your inquiry… '+sec+'s elapsed (please keep this page open)');
+}, 1000);
+function stopElapsed(){ clearInterval(elapsedTimer); }
 
-function mailtoFallback(){
+function mailtoFallback(reason){
+stopElapsed();
+if (typeof gtag === 'function') gtag('event','inquiry_failed',{product:productText, inquiry_id:inquiryId, reason:reason||'unconfirmed'});
 var lines = [];
 if (name) lines.push((LANG==='zh'?'姓名：':'Name: ') + name);
 if (company) lines.push((LANG==='zh'?'公司：':'Company: ') + company);
@@ -1369,7 +1381,8 @@ box.appendChild(mail);
 
 function postInquiry(fileData){
 var params = new URLSearchParams();
-params.append('name', name);
+params.append('name', name || '(未填写姓名)');
+params.append('inquiry_id', inquiryId);
 params.append('company', company);
 params.append('contact', contact);
 params.append('product', productText);
@@ -1381,35 +1394,73 @@ params.append('website', (document.getElementById('fWebsite')||{}).value || '');
 if (fileData){ params.append('file_data', fileData.data); params.append('file_name', file.name); params.append('file_type', file.type || 'application/octet-stream'); }
 var controller = new AbortController();
 var done = false;
-var timer = setTimeout(function(){ if (!done){ done = true; controller.abort(); btn.disabled = false; mailtoFallback(); } }, 120000);
-fetch(FORM_ENDPOINT, { method: 'POST', mode: 'no-cors', signal: controller.signal, body: params })
-.then(function(){
-if (done) return;
-done = true;
-clearTimeout(timer);
+var timer = setTimeout(function(){ if (!done){ done = true; controller.abort(); btn.disabled = false; mailtoFallback('timeout'); } }, 120000);
+function showUnconfirmed(){
+stopElapsed();
 btn.disabled = false;
 box.className = 'form-msg err';
-box.textContent = LANG==='zh' ? '已尝试发送，暂时无法确认收件。内容已保留。急单请致电，或改用邮件并重新附上图纸。 ' : 'Delivery unconfirmed. Your entries are preserved. For urgent requests, call or email us and reattach your drawing. ';
+box.textContent = (LANG==='zh' ? '已尝试发送，暂时无法确认收件（编号 '+inquiryId+'）。内容已保留。急单请致电，或改用邮件并重新附上图纸。 ' : 'Delivery unconfirmed (ref '+inquiryId+'). Your entries are preserved. For urgent requests, call or email us and reattach your drawing. ');
 [['mailto:sales@qingxunyi.com','sales@qingxunyi.com'],['tel:+8618122828313','+86 181-2282-8313']].forEach(function(item){
 var link = document.createElement('a');
 link.href = item[0]; link.textContent = item[1]; link.style.textDecoration = 'underline';
 box.appendChild(link); box.appendChild(document.createTextNode(' '));
 });
-if (typeof gtag === 'function') gtag('event','inquiry_unconfirmed',{product:productText});
+if (typeof gtag === 'function') gtag('event','inquiry_failed',{product:productText, inquiry_id:inquiryId, reason:'unconfirmed'});
+}
+function showAccepted(){
+stopElapsed();
+btn.disabled = false;
+box.className = 'form-msg ok';
+box.textContent = LANG==='zh' ? '已收到您的询盘，编号 '+inquiryId+'，我们一般在 24 小时内回复。' : 'Inquiry received, ref '+inquiryId+'. We usually reply within 24 hours.';
+if (!leadFired && typeof gtag === 'function'){
+leadFired = true;
+gtag('event','inquiry_accepted',{product:productText, inquiry_id:inquiryId});
+gtag('event','generate_lead',{product:productText, inquiry_id:inquiryId});
+}
+}
+function pollStatus(attempt){
+if (attempt > 5){ showUnconfirmed(); return; }
+var cb = '__qxyStatus' + Date.now() + attempt;
+var script = document.createElement('script');
+var settled = false;
+function cleanup(){ try{ delete window[cb]; }catch(e){ window[cb] = undefined; } if (script.parentNode) script.parentNode.removeChild(script); }
+window[cb] = function(resp){
+if (settled) return; settled = true; cleanup();
+if (resp && resp.ok && resp.status === 'accepted'){ showAccepted(); }
+else { setTimeout(function(){ pollStatus(attempt+1); }, 3000); }
+};
+script.onerror = function(){
+if (settled) return; settled = true; cleanup();
+setTimeout(function(){ pollStatus(attempt+1); }, 3000);
+};
+script.src = FORM_ENDPOINT + '?action=status&id=' + encodeURIComponent(inquiryId) + '&callback=' + cb;
+document.head.appendChild(script);
+setTimeout(function(){
+if (settled) return; settled = true; cleanup();
+pollStatus(attempt+1);
+}, 4000);
+}
+fetch(FORM_ENDPOINT, { method: 'POST', mode: 'no-cors', signal: controller.signal, body: params })
+.then(function(){
+if (done) return;
+done = true;
+clearTimeout(timer);
+box.textContent = LANG==='zh' ? '已发送，正在确认收件……编号 '+inquiryId : 'Sent, confirming receipt… ref '+inquiryId;
+pollStatus(1);
 })
 .catch(function(){
 if (done) return;
 done = true;
 clearTimeout(timer);
 btn.disabled = false;
-mailtoFallback();
+mailtoFallback('network');
 });
 }
 
 if (file){
 var reader = new FileReader();
 reader.onload = function(){ postInquiry({ data: reader.result.split(',')[1] }); };
-reader.onerror = function(){ btn.disabled = false; mailtoFallback(); };
+reader.onerror = function(){ btn.disabled = false; mailtoFallback('file_read'); };
 reader.readAsDataURL(file);
 } else {
 postInquiry(null);
