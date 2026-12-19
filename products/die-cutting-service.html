@@ -131,7 +131,9 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-3GDXPHQQZ3');
 </script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页 Home", "item": "https://qingxunyi.com/"}, {"@type": "ListItem", "position": 2, "name": "产品中心 Products", "item": "https://qingxunyi.com/#products"}, {"@type": "ListItem", "position": 3, "name": "模切加工服务", "item": "https://qingxunyi.com/products/die-cutting-service.html"}]}</script><script defer src="/assets/qxy-contact-intent-v1.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页 Home", "item": "https://qingxunyi.com/"}, {"@type": "ListItem", "position": 2, "name": "产品中心 Products", "item": "https://qingxunyi.com/#products"}, {"@type": "ListItem", "position": 3, "name": "模切加工服务", "item": "https://qingxunyi.com/products/die-cutting-service.html"}]}</script>
+<link rel="stylesheet" href="/assets/contact.css">
+<script defer src="/assets/contact.js"></script>
 </head>
 <body>
 <header class="site"><div class="wrap"><div class="topbar">
@@ -230,7 +232,6 @@ function loadImages(){if(!loaded){loaded=new Promise(function(resolve,reject){va
 function fill(img){loadImages().then(function(){var d=(window.QXY_IMAGES&&window.QXY_IMAGES[img.getAttribute('data-img')])||(window.QXY_PRODUCT_IMAGES&&window.QXY_PRODUCT_IMAGES[img.getAttribute('data-pimg')]);if(d)img.src=d;else setTimeout(function(){fill(img);},600);}).catch(function(){});}
 var imgs=document.querySelectorAll('img[data-img],img[data-pimg]');
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);fill(e.target);}});},{rootMargin:'300px'});imgs.forEach(function(img){io.observe(img);});}else{imgs.forEach(fill);}
-document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){a.addEventListener('click',function(){if(typeof gtag==='function')gtag('event','contact_whatsapp');});});
 })();
 </script>
 <script>(function(){var bp=document.createElement('script');var curProtocol=window.location.protocol.split(':')[0];if(curProtocol==='https'){bp.src='https://zz.bdstatic.com/linksubmit/push.js';}else{bp.src='http://push.zhanzhang.baidu.com/push.js';}var s=document.getElementsByTagName('script')[0];s.parentNode.insertBefore(bp,s);})();</script><section><h2>相关产品与指南 / Related</h2><ul><li><a href="/products/protective-film.html">Custom die-cut protective film</a>（保护膜模切）· <a href="/cn/protective-film.html">中文</a></li><li><a href="/products/eva-foam.html">Custom die-cut EVA foam gasket</a>（EVA泡棉模切）· <a href="/cn/eva-foam.html">中文</a></li><li><a href="/products/3m-adhesive-tape.html">Die-cut adhesive tape</a>（背胶模切）· <a href="/cn/3m-adhesive-tape.html">中文</a></li><li><a href="/products/pc-mylar-insulation.html">PC mylar insulation sheet die cutting</a>（PC绝缘麦拉片模切）· <a href="/cn/pc-mylar-insulation.html">中文</a></li><li><a href="/guides/protective-film-supplier-china.html">Protective film supplier in China guide</a></li><li><a href="/guides/how-to-order-die-cut-parts.html">How to order custom die-cut parts</a></li><li><a href="/cn/">中文站：东莞模切加工</a></li></ul></section></body>

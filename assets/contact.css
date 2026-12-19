@@ -1,0 +1,26 @@
+.qxy-contact,.qxy-dock,.qxy-mobile{font:16px/1.5 system-ui,sans-serif;color:#12364e;box-sizing:border-box}
+.qxy-contact{margin:32px auto;max-width:1140px;padding:24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;border:1px solid #d4e1e6;border-radius:16px;background:#f2f7fa;text-align:left}
+.qxy-contact>div:first-child{flex:1 1 320px}
+.qxy-contact strong{font-size:21px;color:#103550}
+.qxy-contact p{margin:5px 0 0;color:#445f71;font:15px/1.55 system-ui,sans-serif}
+.qxy-links{display:flex;gap:8px;flex-wrap:wrap}
+.qxy-links a,.qxy-dock summary,.qxy-mobile a{display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 15px;border-radius:9px;background:#143c58;color:white!important;font:600 15px/1.25 system-ui,sans-serif;text-decoration:none!important;cursor:pointer}
+.qxy-links a.qxy-whatsapp,.qxy-mobile a.qxy-whatsapp{background:#087657}
+.qxy-links a.qxy-messenger,.qxy-mobile a.qxy-messenger{background:#2159ba}
+.qxy-links a.qxy-instagram{background:#7a3664}
+.qxy-links a:hover,.qxy-dock summary:hover{filter:brightness(1.15)}
+.qxy-dock{position:fixed;right:18px;bottom:24px;z-index:65;padding:0;margin:0;border:0;background:transparent;box-shadow:0 4px 18px #102f4626;border-radius:10px}
+.qxy-dock summary{list-style:none}
+.qxy-dock summary::-webkit-details-marker{display:none}
+.qxy-dock .qxy-links{position:absolute;right:0;bottom:calc(100% + 8px);background:white;padding:10px;display:grid;border-radius:12px;box-shadow:0 5px 20px #102f4633}
+.qxy-mobile{display:none}
+@media(max-width:720px){
+ .qxy-contact{padding:16px;margin:24px 10px}
+ .qxy-contact .qxy-links{display:grid;grid-template-columns:1fr 1fr;width:100%}
+ .qxy-contact .qxy-links a{padding:0 4px;font-size:14px}
+ .qxy-dock{display:none}
+ .qxy-mobile{display:grid;grid-template-columns:1fr 1fr .8fr;position:fixed;bottom:0;left:0;right:0;z-index:70;padding-bottom:env(safe-area-inset-bottom);background:#143c58}
+ .qxy-mobile a,.sticky-cta a{padding:0 2px!important;font-size:clamp(12px,3.5vw,15px)!important;min-height:52px;border-radius:0}
+ body:has(.qxy-mobile){padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+}
+@media print{.qxy-dock,.qxy-mobile{display:none}}
